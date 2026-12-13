@@ -18,19 +18,19 @@
 <link rel="canonical" href="https://skypai0326.github.io/course-ipas-ai-beginner/CH8.html">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--c-bg:#f5f3ee;--c-surface:#edeae3;--c-card:#ffffff;--c-border:#d8d4cb;--c-border-soft:#e8e4da;--c-text:#2c2b28;--c-muted:#7a766d;--c-faint:#bcb8ae;--c-main:#7a9ea3;--c-warn:#b5703a;--radius:4px;--radius-sm:3px;--content-w:780px}
+:root{--c-bg:#f7fafc;--c-surface:#eef3f9;--c-card:#fcfdfe;--c-border:#dee7ef;--c-border-soft:#e8eef4;--c-text:#344552;--c-muted:#586c80;--c-faint:#5d7083;--c-main:#3c5a73;--c-warn:#3c5a73;--radius:4px;--radius-sm:3px;--content-w:780px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-text);line-height:1.8;word-break:break-word;overflow-wrap:break-word;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--c-text);color:#fff;padding:10px 16px;border-radius:0 0 var(--radius) 0;font-size:.85rem;text-decoration:none}
 .skip-link:focus{left:0}
 a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--c-text);outline-offset:2px;border-radius:4px}
-.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(245,243,238,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px}
+.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(247,250,252,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px}
 .logo{font-family:'Shippori Mincho',serif;font-weight:700;font-size:1.05rem;color:var(--c-text);letter-spacing:.05em;text-decoration:none}
 .topbar-divider{width:1px;height:18px;background:var(--c-border)}
 .topbar-sub{font-size:.8rem;color:var(--c-muted)}
 .spacer{flex:1}
-.topbar-tag{font-size:.72rem;color:var(--c-main);border:1px solid rgba(122,158,163,.3);background:transparent;padding:3px 12px;border-radius:99px;font-weight:500;letter-spacing:.06em}
+.topbar-tag{font-size:.72rem;color:var(--c-main);border:1px solid rgba(60,90,115,.3);background:transparent;padding:3px 12px;border-radius:99px;font-weight:500;letter-spacing:.06em}
 .progress-strip{height:2px;background:transparent;position:sticky;top:56px;z-index:49}
 .progress-fill{height:100%;background:var(--c-text);opacity:.75;width:0%;transition:width .1s}
 .page-hero{max-width:var(--content-w);margin:0 auto;padding:64px 48px 48px}
@@ -51,7 +51,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .intro-label{font-size:.72rem;color:var(--c-text);letter-spacing:.15em;font-weight:500;margin-bottom:10px}
 .intro-text{font-size:.92rem;color:var(--c-muted);line-height:1.9}
 /* 警示色 banner — 章首三大聲明 */
-.warn-banner{background:#fef3ec;border:1px solid #f0c4a0;border-left:4px solid var(--c-warn);border-radius:var(--radius);padding:24px 28px;margin:0 0 32px}
+.warn-banner{background:#eef3f9;border:1px solid #f0c4a0;border-left:4px solid var(--c-warn);border-radius:var(--radius);padding:24px 28px;margin:0 0 32px}
 .warn-banner-title{font-family:'Shippori Mincho',serif;font-size:.95rem;font-weight:700;color:var(--c-warn);letter-spacing:.05em;margin-bottom:14px}
 .warn-banner ol{padding-left:1.4em;margin:0}
 .warn-banner li{font-size:.9rem;color:#5c3a1e;line-height:1.85;margin-bottom:6px}
@@ -67,7 +67,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .data-table th{background:var(--c-surface);color:var(--c-text);font-weight:700;padding:10px 14px;text-align:left;border-bottom:1px solid var(--c-border);font-size:.8rem;letter-spacing:.05em}
 .data-table td{padding:10px 14px;border-bottom:1px solid var(--c-border-soft);color:var(--c-text);vertical-align:top;line-height:1.7}
 .data-table tr:last-child td{border-bottom:none}
-.data-table tr:hover td{background:rgba(122,158,163,.04)}
+.data-table tr:hover td{background:rgba(60,90,115,.04)}
 .data-table th,.data-table td{word-break:keep-all;overflow-wrap:break-word}
 .data-table th:first-child,.data-table td:first-child{white-space:nowrap}
 .lesson-section table th{padding-top:14px;padding-bottom:14px}
@@ -78,7 +78,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .question-card-q{font-size:.92rem;color:var(--c-text);font-weight:500;line-height:1.7;margin-bottom:14px}
 .question-card-opts{list-style:none;margin-bottom:16px;display:flex;flex-direction:column;gap:6px}
 .question-card-opts li{font-size:.88rem;color:var(--c-muted);padding:8px 14px;border:1px solid var(--c-border-soft);border-radius:var(--radius-sm);line-height:1.6}
-.question-card-opts li.correct{border-color:rgba(90,122,90,.4);background:rgba(90,122,90,.06);color:#3a5a3a;font-weight:500}
+.question-card-opts li.correct{border-color:rgba(60,90,115,.4);background:rgba(60,90,115,.06);color:#3a5a3a;font-weight:500}
 .question-card-detail{background:var(--c-surface);border-radius:var(--radius-sm);padding:14px 16px;margin-top:4px}
 .question-card-detail-label{font-size:.72rem;color:var(--c-muted);letter-spacing:.08em;font-weight:700;margin-bottom:6px}
 .question-card-detail-text{font-size:.85rem;color:var(--c-text);line-height:1.85}
@@ -96,28 +96,28 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .direction-num{font-size:.72rem;color:var(--c-main);font-weight:700;letter-spacing:1px;margin-bottom:6px}
 .direction-name{font-family:'Shippori Mincho',serif;font-size:.95rem;font-weight:700;color:var(--c-text);margin-bottom:8px}
 .direction-desc{font-size:.82rem;color:var(--c-muted);line-height:1.75}
-.direction-tag{display:inline-block;font-size:.72rem;color:var(--c-warn);border:1px solid rgba(181,112,58,.3);padding:2px 8px;border-radius:99px;margin-top:8px}
+.direction-tag{display:inline-block;font-size:.72rem;color:var(--c-warn);border:1px solid rgba(60,90,115,.3);padding:2px 8px;border-radius:99px;margin-top:8px}
 /* 常見觀念釐清 */
 .myth-grid{display:flex;flex-direction:column;gap:12px;margin:20px 0}
 .myth-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .myth-cell{background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);padding:14px 16px}
 .myth-cell.wrong{border-top:3px solid #d4a090}
-.myth-cell.right{border-top:3px solid rgba(90,122,90,.6)}
+.myth-cell.right{border-top:3px solid rgba(60,90,115,.6)}
 .myth-label{font-size:.72rem;font-weight:700;letter-spacing:.08em;margin-bottom:8px}
-.myth-cell.wrong .myth-label{color:#b5633a}
+.myth-cell.wrong .myth-label{color:#2d465b}
 .myth-cell.right .myth-label{color:#4a7a4a}
 .myth-text{font-size:.85rem;color:var(--c-text);line-height:1.75}
 /* 速查表 */
 .quick-table-wrap{background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);padding:24px;margin:20px 0}
 .quick-table-title{font-family:'Shippori Mincho',serif;font-size:1rem;font-weight:700;margin-bottom:16px}
 /* 分層標籤 */
-.skip-badge{display:inline-block;font-size:.7rem;font-weight:700;color:#7a5a3a;background:#fdf5ec;border:1px solid #e8c98a;padding:2px 10px;border-radius:99px;letter-spacing:.04em;margin-left:8px;vertical-align:middle}
+.skip-badge{display:inline-block;font-size:.7rem;font-weight:700;color:#2d465b;background:#eef3f9;border:1px solid #e8c98a;padding:2px 10px;border-radius:99px;letter-spacing:.04em;margin-left:8px;vertical-align:middle}
 /* 補充段 banner */
-.supplement-banner{background:#fdf8f0;border:1px solid #e8c98a;border-left:3px solid #c9963a;border-radius:var(--radius);padding:14px 18px;margin:0 0 20px;font-size:.88rem;color:var(--c-text);line-height:1.8}
+.supplement-banner{background:#eef3f9;border:1px solid #e8c98a;border-left:3px solid #3c5a73;border-radius:var(--radius);padding:14px 18px;margin:0 0 20px;font-size:.88rem;color:var(--c-text);line-height:1.8}
 /* nav footer */
 .nav-footer{max-width:var(--content-w);margin:0 auto;padding:32px 48px 64px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.nav-btn{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--c-main);text-decoration:none;padding:10px 20px;border:1px solid rgba(122,158,163,.3);border-radius:var(--radius);transition:background .2s,border-color .2s}
-.nav-btn:hover{background:rgba(122,158,163,.07);border-color:var(--c-main)}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--c-main);text-decoration:none;padding:10px 20px;border:1px solid rgba(60,90,115,.3);border-radius:var(--radius);transition:background .2s,border-color .2s}
+.nav-btn:hover{background:rgba(60,90,115,.07);border-color:var(--c-main)}
 .nav-btn.primary{background:var(--c-main);color:#fff;border-color:var(--c-main)}
 .nav-btn.primary:hover{filter:brightness(.92)}
 .footer{border-top:1px solid var(--c-border);padding:24px 48px;display:flex;align-items:center;gap:16px}
@@ -131,15 +131,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 </head>
 <body>
 <style id="_gs">
-#_gate{position:fixed;inset:0;z-index:9999;background:#f5f3ee;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
-#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fff;border:1px solid #d8d4cb;border-radius:6px;text-align:center}
-#_gate-title{font-family:'Noto Serif TC',serif;font-size:1.35rem;font-weight:700;color:#2c2b28;margin-bottom:8px}
-#_gate-sub{font-size:.8rem;color:#8c8880;margin-bottom:28px;line-height:1.7}
-#_gate-input{width:100%;padding:10px 14px;border:1px solid #d8d4cb;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f5f3ee;color:#2c2b28;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
-#_gate-input:focus{border-color:#6b7fa3;background:#fff}
-#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#6b7fa3;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
-#_gate-btn:hover{background:#5c6f91}
-#_gate-err{font-size:.76rem;color:#b5703a;margin-top:10px;min-height:16px}
+#_gate{position:fixed;inset:0;z-index:9999;background:#f7fafc;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
+#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fcfdfe;border:1px solid #dee7ef;border-radius:6px;text-align:center}
+#_gate-title{font-family:'Shippori Mincho',serif;font-size:1.35rem;font-weight:700;color:#344552;margin-bottom:8px}
+#_gate-sub{font-size:.8rem;color:#586c80;margin-bottom:28px;line-height:1.7}
+#_gate-input{width:100%;padding:10px 14px;border:1px solid #dee7ef;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f7fafc;color:#344552;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
+#_gate-input:focus{border-color:#3c5a73;background:#fcfdfe}
+#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#3c5a73;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
+#_gate-btn:hover{background:#2d465b}
+#_gate-err{font-size:.76rem;color:#9a463d;margin-top:10px;min-height:16px}
 </style>
 <div id="_gate">
   <div id="_gate-box">
@@ -535,13 +535,13 @@ print(x_test.shape)</code></div>
  <div class="callout-body">CLIP 把文字和圖像對應到「相同的語義空間」。<strong>功能不是「生成」而是「對齊」</strong>，把多模態的向量拉到同一個比對空間。它是 GPT-4o、Gemini 多模態能力的關鍵基礎，可延伸到音訊。</div>
  </div>
 
- <p class="body-text" style="font-weight:500;margin-top:20px;margin-bottom:2px">Zero-Shot vs Few-Shot Learning <span class="skip-badge">中級延伸｜初級可跳過</span> <span style="font-size:.72rem;color:var(--c-main);border:1px solid rgba(122,158,163,.3);padding:2px 7px;border-radius:99px;font-weight:500;margin-left:6px"></span></p>
+ <p class="body-text" style="font-weight:500;margin-top:20px;margin-bottom:2px">Zero-Shot vs Few-Shot Learning <span class="skip-badge">中級延伸｜初級可跳過</span> <span style="font-size:.72rem;color:var(--c-main);border:1px solid rgba(60,90,115,.3);padding:2px 7px;border-radius:99px;font-weight:500;margin-left:6px"></span></p>
  <div class="callout tip">
  <div class="callout-icon" aria-hidden="true">💡</div>
  <div class="callout-body"><strong>ZSL（Zero-Shot）</strong>：沒有任何訓練資料下，模型能處理沒見過的新類別（靠語義對齊）。<strong>FSL（Few-Shot）</strong>：少量樣本下還能達到不錯表現。<strong>One-shot</strong>比 Few-shot 更狠 — 只看一個範例就學。一張圖翻轉 / 放大縮小 / 旋轉就是「不同圖片」，所以一張圖可以變成幾十到幾百張訓練樣本，這是 FSL / ZSL 能成立的工程基礎。</div>
  </div>
 
- <p class="body-text" style="font-weight:500;margin-top:20px;margin-bottom:2px">Transformer = 注意力機制（單一識別重點） <span class="skip-badge">中級延伸｜初級可跳過</span> <span style="font-size:.72rem;color:var(--c-main);border:1px solid rgba(122,158,163,.3);padding:2px 7px;border-radius:99px;font-weight:500;margin-left:6px"></span></p>
+ <p class="body-text" style="font-weight:500;margin-top:20px;margin-bottom:2px">Transformer = 注意力機制（單一識別重點） <span class="skip-badge">中級延伸｜初級可跳過</span> <span style="font-size:.72rem;color:var(--c-main);border:1px solid rgba(60,90,115,.3);padding:2px 7px;border-radius:99px;font-weight:500;margin-left:6px"></span></p>
  <div class="callout tip">
  <div class="callout-icon" aria-hidden="true">💡</div>
  <div class="callout-body">「Transformer 看到注意力機制就直接綁，沒有別的」。Transformer 解決兩件事：(1) 模型聚焦在最重要的部分；(2) 打破 RNN 的序列依賴瓶頸。衍生出 <strong>BERT（理解文字，Google）</strong> 和 <strong>GPT（生成，OpenAI）</strong> 兩支主流。</div>
