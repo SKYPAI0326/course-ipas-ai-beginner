@@ -623,7 +623,9 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <div class="outcome-item">認識 GAN、VAE、Diffusion 三大生成式流派的用途與代表模型</div>
 <div class="outcome-item">不會把 SVM、決策樹、VGG 誤判為生成式 AI</div>
 <div class="outcome-item">能正確回答 10 題 iPAS 官方樣題（S1-Q7、Q25、Q26、Q28–Q30、Q32、Q33、S2-Q10、Q13）</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>先把兩個詞<em>翻譯成白話</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">這章學完你能回答的問題：ChatGPT 跟 Google 翻譯差在哪？DALL·E 為什麼叫生成式？公司想做客服自動回覆要用哪種 AI？不必懂數學公式——考試只考「應用判別、模型分類、組成元件」三類，白話版就夠用。</p><p data-kind="範例">鑑別式 AI（Discriminative AI）<br/><strong>在做什麼：</strong>判斷、分類、預測已存在的東西<br/><strong>一句話比喻：</strong>老師批改考卷——這是貓還是狗？這封信是垃圾還是正常？<br/><strong>輸出：</strong>標籤或數字（不生出新東西）</p><p data-kind="範例">生成式 AI（Generative AI）<br/><strong>在做什麼：</strong>創造全新的內容<br/><strong>一句話比喻：</strong>學生寫考卷——畫一張新的貓圖、寫一段廣告文案、合成一段語音<br/><strong>輸出：</strong>新的文字、圖像、音訊（無中生有）</p><section data-kind="重點"><section data-kind="重點"><p>🪧</p></section><section data-kind="重點"><p><strong>記法：</strong>看到「判斷／辨識／分類／預測」一律是鑑別式；看到「生成／創作／合成／撰寫」一律是生成式。</p></section></section><h3>生活化舉例對比（必背）</h3><table><tbody><tr><th>任務</th><td>鑑別式 / 生成式？（原因）</td></tr><tr><th>Gmail 自動把廣告信丟垃圾匣</th><td><strong>鑑別式</strong>——在「分類」既有的信件</td></tr><tr><th>ChatGPT 幫你寫產品文案</th><td><strong>生成式</strong>——在「創作」新文字</td></tr><tr><th>銀行 AI 判斷刷卡是否盜刷</th><td><strong>鑑別式</strong>——在「判斷」交易屬於哪一類</td></tr><tr><th>Midjourney 生成「太空人騎馬」圖</th><td><strong>生成式</strong>——在「創作」新圖像</td></tr><tr><th>自駕車辨識前方是行人還是路樹</th><td><strong>鑑別式</strong>——在「辨識」物體類別</td></tr><tr><th>Suno 幫你寫一首歌</th><td><strong>生成式</strong>——在「合成」新音樂</td></tr></tbody></table><details><summary>🔬 想多懂一點？——數學符號版（考試不考，點開展開）</summary><p>教科書會講「鑑別式學的是 P(y|x)，生成式學的是 P(x,y)」。白話：</p><ul>
+</div></figure><p data-kind="眉標">(01)</p><h2>先把兩個詞<em>翻譯成白話</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">這章學完你能回答的問題：ChatGPT 跟 Google 翻譯差在哪？DALL·E 為什麼叫生成式？公司想做客服自動回覆要用哪種 AI？不必懂數學公式——考試只考「應用判別、模型分類、組成元件」三類，白話版就夠用。</p><p data-kind="範例">鑑別式 AI（Discriminative AI）<br/><strong>在做什麼：</strong>判斷、分類、預測已存在的東西<br/><strong>一句話比喻：</strong>老師批改考卷——這是貓還是狗？這封信是垃圾還是正常？<br/><strong>輸出：</strong>標籤或數字（不生出新東西）</p><p data-kind="範例">生成式 AI（Generative AI）<br/><strong>在做什麼：</strong>創造全新的內容<br/><strong>一句話比喻：</strong>學生寫考卷——畫一張新的貓圖、寫一段廣告文案、合成一段語音<br/><strong>輸出：</strong>新的文字、圖像、音訊（無中生有）</p><section data-kind="重點"><p>🪧
+<strong>記法：</strong>看到「判斷／辨識／分類／預測」一律是鑑別式；看到「生成／創作／合成／撰寫」一律是生成式。
+</p></section><h3>生活化舉例對比（必背）</h3><table><tbody><tr><th>任務</th><td>鑑別式 / 生成式？（原因）</td></tr><tr><th>Gmail 自動把廣告信丟垃圾匣</th><td><strong>鑑別式</strong>——在「分類」既有的信件</td></tr><tr><th>ChatGPT 幫你寫產品文案</th><td><strong>生成式</strong>——在「創作」新文字</td></tr><tr><th>銀行 AI 判斷刷卡是否盜刷</th><td><strong>鑑別式</strong>——在「判斷」交易屬於哪一類</td></tr><tr><th>Midjourney 生成「太空人騎馬」圖</th><td><strong>生成式</strong>——在「創作」新圖像</td></tr><tr><th>自駕車辨識前方是行人還是路樹</th><td><strong>鑑別式</strong>——在「辨識」物體類別</td></tr><tr><th>Suno 幫你寫一首歌</th><td><strong>生成式</strong>——在「合成」新音樂</td></tr></tbody></table><details><summary>🔬 想多懂一點？——數學符號版（考試不考，點開展開）</summary><p>教科書會講「鑑別式學的是 P(y|x)，生成式學的是 P(x,y)」。白話：</p><ul>
 <li><strong>P(y|x)</strong>：「已知輸入 x，推算標籤 y 的機率」——就是鑑別，從資料推結論。</li>
 <li><strong>P(x,y) / P(x)</strong>：「學整個分佈，能生出新的 x」——就是生成，從分佈創新樣本。</li>
 </ul><p>考試只考「應用判別」，不考這兩個機率符號。認識就好。</p></details><p data-kind="眉標">(02)</p><h2>鑑別式 AI——<em>常見模型與應用</em></h2><p><strong>白話定義：</strong>鑑別式 AI（Discriminative AI, DAI）學會「從特徵推出標籤」。給它一張照片，它告訴你「這是貓」；給它一封信，它告訴你「這是垃圾信」。</p><h3>你早就見過的鑑別式模型（從 CH3 來的老朋友）</h3><table>
@@ -638,7 +640,9 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <tr><td><strong>CNN</strong></td><td>卷積神經網路</td><td>看圖判斷（影像分類）</td><td>人臉辨識、X 光分類</td></tr>
 <tr><td><strong>VGG</strong></td><td>視覺幾何組（Oxford）</td><td>CNN 的經典架構，主要分類</td><td>ImageNet 影像分類 — 鑑別式</td></tr>
 </tbody>
-</table><section data-kind="重點"><section data-kind="重點"><p>📌</p></section><section data-kind="重點"><p><strong>S1-Q25 連動：</strong>神經網路與傳統機器學習主要差別是「<strong>透過多層結構學習複雜特徵</strong>」。傳統 ML 需要人工設計特徵；神經網路只要丟資料，它<em>自己</em>找特徵。</p></section></section><h3>鑑別式 AI 的 4 大應用類別</h3><h3>(01) 分類</h3><p>垃圾信過濾、病灶有無判讀、產品瑕疵檢測</p><h3>(02) 預測</h3><p>房價、銷售額、設備異常停機時間</p><h3>(03) 辨識</h3><p>人臉、語音、車牌、指紋識別</p><p>共同特徵：輸入都是「<strong>已存在的資料</strong>」，輸出是「<strong>標籤或數字</strong>」——沒有「無中生有」。</p><p data-kind="眉標">(03)</p><h2>生成式 AI——<em>三大流派與應用</em></h2><p><strong>白話定義：</strong>生成式 AI（Generative AI, GAI）學會「<strong>自己生出</strong>新內容」。給它一段提示，它畫一張新的圖、寫一篇新的文章、合成一段新的語音。</p><h3>三大基礎流派（必懂用途，不必懂內部）</h3><table>
+</table><section data-kind="重點"><p>📌
+<strong>S1-Q25 連動：</strong>神經網路與傳統機器學習主要差別是「<strong>透過多層結構學習複雜特徵</strong>」。傳統 ML 需要人工設計特徵；神經網路只要丟資料，它<em>自己</em>找特徵。
+</p></section><h3>鑑別式 AI 的 4 大應用類別</h3><h3>(01) 分類</h3><p>垃圾信過濾、病灶有無判讀、產品瑕疵檢測</p><h3>(02) 預測</h3><p>房價、銷售額、設備異常停機時間</p><h3>(03) 辨識</h3><p>人臉、語音、車牌、指紋識別</p><p>共同特徵：輸入都是「<strong>已存在的資料</strong>」，輸出是「<strong>標籤或數字</strong>」——沒有「無中生有」。</p><p data-kind="眉標">(03)</p><h2>生成式 AI——<em>三大流派與應用</em></h2><p><strong>白話定義：</strong>生成式 AI（Generative AI, GAI）學會「<strong>自己生出</strong>新內容」。給它一段提示，它畫一張新的圖、寫一篇新的文章、合成一段新的語音。</p><h3>三大基礎流派（必懂用途，不必懂內部）</h3><table>
 <thead>
 <tr><th>流派</th><th>全名</th><th>一句話</th><th>代表應用</th></tr>
 </thead>
@@ -647,7 +651,11 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <tr><td><strong>VAE</strong></td><td>Variational Autoencoder 變分自編碼器</td><td>把資料壓成潛在空間再生成</td><td>影像/語音生成、風格遷移</td></tr>
 <tr><td><strong>Diffusion</strong></td><td>Diffusion Model 擴散模型</td><td>從雜訊逐步「去噪」還原成清晰圖</td><td>DALL·E 2、Stable Diffusion、Midjourney</td></tr>
 </tbody>
-</table><section data-kind="重點"><section data-kind="重點"><p>📌</p></section><section data-kind="重點"><p><strong>S2-Q11 連動：</strong>DALL·E 2 最關鍵技術是「<strong>擴散模型（Diffusion Model）</strong>」。早期 DALL·E 1 用 GAN，DALL·E 2 起換成 Diffusion，是當前圖像生成主流。</p></section></section><h3>GAN「警察 vs 小偷」故事</h3><table><tbody><tr><th>生成器（Generator）</th><td>扮演「假鈔小偷」——努力造出看起來像真鈔的假鈔</td></tr><tr><th>鑑別器（Discriminator）</th><td>扮演「警察」——努力分辨哪些是真鈔、哪些是假鈔</td></tr></tbody></table><p>兩邊互相對抗訓練：警察愈來愈會抓 → 小偷愈來愈會造 → 最後生成器幾乎能造出以假亂真的內容。<strong>訓練完把「小偷」單獨拿出來用，就是生成器。</strong></p><section data-kind="重點"><section data-kind="重點"><p>📌</p></section><section data-kind="重點"><p><strong>S1-Q26 連動：</strong>GAN 的描述何者正確？正解是「<strong>GAN 由生成器和鑑別器組成</strong>」——只要記住「生成器 + 鑑別器」這個組成，這題就拿分。</p></section></section><h3>Diffusion「拍立得反向顯影」比喻</h3><table><tbody><tr><th>正向擴散（訓練時）</th><td>把清晰圖一步一步加雜訊，直到變成完全的雜訊</td></tr><tr><th>反向擴散（生成時）</th><td>從一張雜訊圖開始，一步一步「去除雜訊」，最後還原成清晰圖</td></tr></tbody></table><p>就像「拍立得顯影過程的反向操作」——先把照片變成霧，再從霧中把照片召喚回來。</p><details><summary>🔬 想多懂一點？——VAE 與 Autoregressive（考試不考細節，點開展開）</summary><p><strong>VAE（變分自編碼器）</strong>：把輸入資料壓縮成「潛在空間」（Latent Space）的一組數字，再從潛在空間「解壓縮」生成新樣本。優點是穩定，缺點是生出來的圖比較模糊。</p><p><strong>Autoregressive（自迴歸模型）</strong>：一個一個地生成下一個元素（下一個字、下一個像素）。GPT 系列就是這類。</p><p>考試只會考「<strong>這些模型是不是生成式</strong>」，不會考內部運作。</p></details><h3>生成式 AI 的 5 大應用類別</h3><table>
+</table><section data-kind="重點"><p>📌
+<strong>S2-Q11 連動：</strong>DALL·E 2 最關鍵技術是「<strong>擴散模型（Diffusion Model）</strong>」。早期 DALL·E 1 用 GAN，DALL·E 2 起換成 Diffusion，是當前圖像生成主流。
+</p></section><h3>GAN「警察 vs 小偷」故事</h3><table><tbody><tr><th>生成器（Generator）</th><td>扮演「假鈔小偷」——努力造出看起來像真鈔的假鈔</td></tr><tr><th>鑑別器（Discriminator）</th><td>扮演「警察」——努力分辨哪些是真鈔、哪些是假鈔</td></tr></tbody></table><p>兩邊互相對抗訓練：警察愈來愈會抓 → 小偷愈來愈會造 → 最後生成器幾乎能造出以假亂真的內容。<strong>訓練完把「小偷」單獨拿出來用，就是生成器。</strong></p><section data-kind="重點"><p>📌
+<strong>S1-Q26 連動：</strong>GAN 的描述何者正確？正解是「<strong>GAN 由生成器和鑑別器組成</strong>」——只要記住「生成器 + 鑑別器」這個組成，這題就拿分。
+</p></section><h3>Diffusion「拍立得反向顯影」比喻</h3><table><tbody><tr><th>正向擴散（訓練時）</th><td>把清晰圖一步一步加雜訊，直到變成完全的雜訊</td></tr><tr><th>反向擴散（生成時）</th><td>從一張雜訊圖開始，一步一步「去除雜訊」，最後還原成清晰圖</td></tr></tbody></table><p>就像「拍立得顯影過程的反向操作」——先把照片變成霧，再從霧中把照片召喚回來。</p><details><summary>🔬 想多懂一點？——VAE 與 Autoregressive（考試不考細節，點開展開）</summary><p><strong>VAE（變分自編碼器）</strong>：把輸入資料壓縮成「潛在空間」（Latent Space）的一組數字，再從潛在空間「解壓縮」生成新樣本。優點是穩定，缺點是生出來的圖比較模糊。</p><p><strong>Autoregressive（自迴歸模型）</strong>：一個一個地生成下一個元素（下一個字、下一個像素）。GPT 系列就是這類。</p><p>考試只會考「<strong>這些模型是不是生成式</strong>」，不會考內部運作。</p></details><h3>生成式 AI 的 5 大應用類別</h3><table>
 <thead>
 <tr><th>類別</th><th>代表工具</th></tr>
 </thead>
@@ -658,7 +666,9 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <tr><td>影片生成</td><td>Runway、Sora</td></tr>
 <tr><td>數據增強/醫療影像合成</td><td>用生成的資料擴充訓練集（給鑑別式 AI 用）</td></tr>
 </tbody>
-</table><section data-kind="重點"><section data-kind="重點"><p>📌</p></section><section data-kind="重點"><p><strong>S1-Q28 連動：</strong>「不是生成式 AI 主要應用」的正解是「<strong>分類醫學影像</strong>」——分類屬於鑑別式 AI，不是生成式。</p></section></section><p data-kind="眉標">(04)</p><h2>核心對比表與<em>容易混淆點</em></h2><h3>鑑別式 vs 生成式（必背）</h3><table>
+</table><section data-kind="重點"><p>📌
+<strong>S1-Q28 連動：</strong>「不是生成式 AI 主要應用」的正解是「<strong>分類醫學影像</strong>」——分類屬於鑑別式 AI，不是生成式。
+</p></section><p data-kind="眉標">(04)</p><h2>核心對比表與<em>容易混淆點</em></h2><h3>鑑別式 vs 生成式（必背）</h3><table>
 <thead>
 <tr><th>維度</th><th>鑑別式 AI</th><th>生成式 AI</th></tr>
 </thead>
@@ -669,19 +679,31 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <tr><td>經典應用</td><td>影像辨識、語音辨識、垃圾信過濾、信用評分</td><td>寫文案、生圖、合成語音、Deepfake</td></tr>
 <tr><td>主要挑戰</td><td>資料偏見、過擬合、標記成本</td><td>幻覺（hallucination）、可控性、計算成本</td></tr>
 </tbody>
-</table><h3>容易混淆點 ⚠️</h3><section data-kind="重點"><section data-kind="重點"><p>🚧</p></section><section data-kind="重點"><p><strong>混淆點 1：CNN 到底算哪邊？</strong><br/>
+</table><h3>容易混淆點 ⚠️</h3><section data-kind="重點"><p>🚧
+
+<strong>混淆點 1：CNN 到底算哪邊？</strong><br/>
  CNN 是一種<strong>網路結構</strong>，不是固定流派。用 CNN 做「分類」→ 鑑別式；用 CNN 做「生成」（GAN 內部也用 CNN）→ 生成式。<br/>
 <strong>VGG 是 CNN 的經典架構，主要用於影像分類，所以是鑑別式。</strong>（S2-Q13 考點）
- </p></section></section><section data-kind="重點"><section data-kind="重點"><p>🚧</p></section><section data-kind="重點"><p><strong>混淆點 2：SVM 是不是生成式？</strong><br/>
+ 
+</p></section><section data-kind="重點"><p>🚧
+
+<strong>混淆點 2：SVM 是不是生成式？</strong><br/>
  不是。SVM 是找「分界超平面」的鑑別式演算法。<strong>S1-Q33 就是這個陷阱</strong>——SVM 不是以「產生新資料」為主要目的的模型。<br/>
  記法：看到 SVM、決策樹、隨機森林、邏輯迴歸、KNN → 全是鑑別式。
- </p></section></section><section data-kind="重點"><section data-kind="重點"><p>🚧</p></section><section data-kind="重點"><p><strong>混淆點 3：「語音識別」是鑑別還是生成？</strong><br/>
+ 
+</p></section><section data-kind="重點"><p>🚧
+
+<strong>混淆點 3：「語音識別」是鑑別還是生成？</strong><br/>
  「語音識別」（把語音轉成文字）是<strong>鑑別式</strong>（在分類聲音對應到哪個字）。<br/>
  「自然語言生成（NLG）」才是生成式（生成文章）。看到「識別 / 辨識 / 分類」→ 鑑別；看到「生成 / 合成 / 創作」→ 生成。
- </p></section></section><section data-kind="重點"><section data-kind="重點"><p>📌</p></section><section data-kind="重點"><p><strong>S1-Q33 連動：</strong>哪個模型「並非以產生新資料為主要設計目的」→ 正解 <strong>SVM</strong><br/>
+ 
+</p></section><section data-kind="重點"><p>📌
+
+<strong>S1-Q33 連動：</strong>哪個模型「並非以產生新資料為主要設計目的」→ 正解 <strong>SVM</strong><br/>
 <strong>S2-Q10 連動：</strong>哪項技術是生成式 AI 的基礎 → 正解 <strong>GAN</strong>（其餘決策樹、聚類、隨機森林都是鑑別式）<br/>
 <strong>S2-Q13 連動：</strong>哪個不是生成式 AI 核心技術 → 正解 <strong>VGG</strong>（分類用 CNN，鑑別式）
- </p></section></section><p data-kind="眉標">(05)</p><h2>多模態 AI 與<em>NLP 補充概念</em></h2><p><strong>多模態 AI（Multimodal AI）</strong>：能同時處理<strong>文字 + 圖片 + 聲音 + 影片</strong>等多種輸入/輸出形式的 AI。題目情境提到「<strong>至少兩種以上資料形式</strong>」就是多模態。</p><p data-kind="範例">單模態<br/>只懂一種形式<br/>例：早期 ChatGPT 3.5 只處理純文字</p><p data-kind="範例">多模態<br/>能跨形式（文字+圖片+語音+影片）<br/>例：GPT-4o 看得懂圖、聽得懂語音、寫得出回覆</p><table>
+ 
+</p></section><p data-kind="眉標">(05)</p><h2>多模態 AI 與<em>NLP 補充概念</em></h2><p><strong>多模態 AI（Multimodal AI）</strong>：能同時處理<strong>文字 + 圖片 + 聲音 + 影片</strong>等多種輸入/輸出形式的 AI。題目情境提到「<strong>至少兩種以上資料形式</strong>」就是多模態。</p><p data-kind="範例">單模態<br/>只懂一種形式<br/>例：早期 ChatGPT 3.5 只處理純文字</p><p data-kind="範例">多模態<br/>能跨形式（文字+圖片+語音+影片）<br/>例：GPT-4o 看得懂圖、聽得懂語音、寫得出回覆</p><table>
 <thead>
 <tr><th>模型</th><th>公司</th><th>多模態能力</th></tr>
 </thead>
@@ -691,7 +713,9 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <tr><td><strong>Claude</strong></td><td>Anthropic</td><td>文字 + 圖片（看得懂截圖、PDF）</td></tr>
 <tr><td><strong>CLIP</strong></td><td>OpenAI</td><td>文字 + 圖片同時理解</td></tr>
 </tbody>
-</table><section data-kind="重點"><section data-kind="重點"><p>📌</p></section><section data-kind="重點"><p><strong>S1-Q7 連動：</strong>使用者語音輸入「一隻戴著太空帽的企鵝在火星跳舞」，AI 產生對應圖片——這屬於哪種生成任務？正解：<strong>(A) 語音生成圖片（Speech-to-Image）</strong>。先看輸入（語音），再看輸出（圖片），直接連連看。</p></section></section><h3>NLP（自然語言處理）4 大子領域</h3><table>
+</table><section data-kind="重點"><p>📌
+<strong>S1-Q7 連動：</strong>使用者語音輸入「一隻戴著太空帽的企鵝在火星跳舞」，AI 產生對應圖片——這屬於哪種生成任務？正解：<strong>(A) 語音生成圖片（Speech-to-Image）</strong>。先看輸入（語音），再看輸出（圖片），直接連連看。
+</p></section><h3>NLP（自然語言處理）4 大子領域</h3><table>
 <thead>
 <tr><th>子領域</th><th>在做什麼</th><th>屬於</th></tr>
 </thead>
@@ -701,7 +725,9 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <tr><td>語意分析（Semantic Analysis）</td><td>理解文本含義，用於情感分析、意圖辨識</td><td>鑑別式</td></tr>
 <tr><td>機器翻譯（Machine Translation）</td><td>跨語言翻譯</td><td>生成式</td></tr>
 </tbody>
-</table><section data-kind="重點"><section data-kind="重點"><p>📌</p></section><section data-kind="重點"><p><strong>S1-Q30 連動（找不正確）：</strong>「語意分析技術理解文本的語意，並<em>主要</em>用於語音識別和機器翻譯」——這是<strong>錯的</strong>。語意分析的主舞台是<strong>情感分析、意圖辨識、文本分類</strong>，不是語音識別。這是「前半對、後半錯」的陷阱題，要把整句話讀完。</p></section></section><details><summary>🔬 想多懂一點？——CNN / RNN / LSTM 深度學習模型（點開展開）</summary><table>
+</table><section data-kind="重點"><p>📌
+<strong>S1-Q30 連動（找不正確）：</strong>「語意分析技術理解文本的語意，並<em>主要</em>用於語音識別和機器翻譯」——這是<strong>錯的</strong>。語意分析的主舞台是<strong>情感分析、意圖辨識、文本分類</strong>，不是語音識別。這是「前半對、後半錯」的陷阱題，要把整句話讀完。
+</p></section><details><summary>🔬 想多懂一點？——CNN / RNN / LSTM 深度學習模型（點開展開）</summary><table>
 <thead>
 <tr><th>模型</th><th>擅長</th><th>一句話比喻</th></tr>
 </thead>
@@ -721,7 +747,9 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <tr><td>即時分析回饋</td><td>生成客服回應文字</td><td>偵測客訴情緒（正負向）</td></tr>
 <tr><td>內容審核</td><td>生成可疑內容範本</td><td>偵測違規內容</td></tr>
 </tbody>
-</table><section data-kind="重點"><section data-kind="重點"><p>📌</p></section><section data-kind="重點"><p><strong>S1-Q29 連動：</strong>哪項是生成式 AI 支援鑑別式 AI 的典型案例？正解：<strong>(A) 模擬交通場景以訓練自動駕駛模型</strong>——「生成式生資料 → 鑑別式拿來學」的標準流程。(B)(C) 都是純鑑別式應用，沒有生成式參與。</p></section></section><p data-kind="眉標">(07)</p><h2>章末練習——<em>10 題官方樣題詳解</em></h2><p>以下 10 題全部出自 iPAS 官方樣題（114 年 9 月版）。每題附白話解說，讀完應能看到題目就直覺選出答案。</p><figure data-kind="示意"><div class="quiz-item">
+</table><section data-kind="重點"><p>📌
+<strong>S1-Q29 連動：</strong>哪項是生成式 AI 支援鑑別式 AI 的典型案例？正解：<strong>(A) 模擬交通場景以訓練自動駕駛模型</strong>——「生成式生資料 → 鑑別式拿來學」的標準流程。(B)(C) 都是純鑑別式應用，沒有生成式參與。
+</p></section><p data-kind="眉標">(07)</p><h2>章末練習——<em>10 題官方樣題詳解</em></h2><p>以下 10 題全部出自 iPAS 官方樣題（114 年 9 月版）。每題附白話解說，讀完應能看到題目就直覺選出答案。</p><figure data-kind="示意"><div class="quiz-item">
 <div class="quiz-q">【S1-Q7】某生成式 AI 模型接收一段語音輸入：「一隻戴著太空帽的企鵝正在火星上跳舞」，並根據該語音產生一張圖像。此類模型最符合下列哪一種生成任務分類？<br/>(A) 語音生成圖片　(B) 圖像生成語音　(C) 語音翻譯　(D) 圖像標註</div>
 <div class="quiz-opts">
 <div class="quiz-opt correct">(A) 語音生成圖片 ✓</div>

@@ -716,10 +716,14 @@ figure[data-kind="示意"] li::before,figure[data-kind="互動"] li::before{cont
 <div class="cat-desc">看圖辨識物件（鑑別式 AI 延伸）</div>
 </div>
 </div>
-</div></figure><section data-kind="重點"><section data-kind="重點"><p>💡</p></section><section data-kind="重點"><p><strong>對應考題</strong>S2-Q8客服系統要的是「自然語言處理（NLP）+ 生成式回應模組」（類別 1），不是排程系統或預測性維護。S2-Q22圖像生成能處理風格多樣、逼真度高、複雜任務（類別 5 進化）。</p></section></section><figure data-kind="示意"><div class="hands-on">
+</div></figure><section data-kind="重點"><p>💡
+<strong>對應考題</strong>S2-Q8客服系統要的是「自然語言處理（NLP）+ 生成式回應模組」（類別 1），不是排程系統或預測性維護。S2-Q22圖像生成能處理風格多樣、逼真度高、複雜任務（類別 5 進化）。
+</p></section><figure data-kind="示意"><div class="hands-on">
 <div class="hands-on-label">動手練習 1</div>
 <div class="hands-on-body">寫下你目前工作中最花時間的 3 件事，對應到 10 個類別中哪個工具最能幫你。<br/>例：每週寫週報 → 類別 1 ChatGPT；產品配圖 → 類別 5 DALL-E；客服回覆 → 類別 1 + 類別 8 串接。</div>
-</div></figure><p data-kind="眉標">(03)</p><h2>一般模型 vs <em>推理模型</em></h2><p>2024 年 OpenAI 推出 o1，市面開始分「秒答型」和「先想再答型」。考題 S2-Q2 考差異，不能跳過。</p><p data-kind="範例">一般模型（GPT-5 系列、Claude 4 系列）<br/>回應速度快，秒答<br/>看到問題直接生成答案<br/>強項：對話、文案、翻譯<br/>適用：日常溝通</p><p data-kind="範例">推理模型（OpenAI o1 / o3 系列）<br/>回應慢，可能 10–60 秒才回<br/>先在內部「想一遍」再回答<br/>強項：數學、程式、邏輯、多步推理<br/>適用：科學分析、複雜決策</p><section data-kind="重點"><section data-kind="重點"><p>💡</p></section><section data-kind="重點"><p>白話比喻：一般模型像「快問快答的同事」，推理模型像「會先在白紙上算一遍才開口的會計師」。</p></section></section><details><summary>▶ 考題詳解 S2-Q2【C】推理模型特點（點開查看）</summary><figure data-kind="示意"><div class="quiz-item">
+</div></figure><p data-kind="眉標">(03)</p><h2>一般模型 vs <em>推理模型</em></h2><p>2024 年 OpenAI 推出 o1，市面開始分「秒答型」和「先想再答型」。考題 S2-Q2 考差異，不能跳過。</p><p data-kind="範例">一般模型（GPT-5 系列、Claude 4 系列）<br/>回應速度快，秒答<br/>看到問題直接生成答案<br/>強項：對話、文案、翻譯<br/>適用：日常溝通</p><p data-kind="範例">推理模型（OpenAI o1 / o3 系列）<br/>回應慢，可能 10–60 秒才回<br/>先在內部「想一遍」再回答<br/>強項：數學、程式、邏輯、多步推理<br/>適用：科學分析、複雜決策</p><section data-kind="重點"><p>💡
+白話比喻：一般模型像「快問快答的同事」，推理模型像「會先在白紙上算一遍才開口的會計師」。
+</p></section><details><summary>▶ 考題詳解 S2-Q2【C】推理模型特點（點開查看）</summary><figure data-kind="示意"><div class="quiz-item">
 <div class="quiz-q"><span class="exam-badge">S2-Q2</span> 下列何者<strong>不是</strong>推理模型的主要特點？</div>
 <div class="quiz-opts">
 <div class="quiz-opt">(A) 具備多步驟邏輯推理能力</div>
@@ -756,7 +760,9 @@ figure[data-kind="示意"] li::before,figure[data-kind="互動"] li::before{cont
 <div class="quiz-opt">(D) 維持預設</div>
 </div>
 <div class="quiz-ans">記法：題目關鍵字「邏輯清晰、準確、一致」→ 直接對應「低溫穩定」。</div>
-</div></figure></details><details><summary>▶ 補充：Top-k 與 Top-p（想多懂一點？）</summary><p><strong>Top-k Sampling</strong>：每次只從機率最高的「前 k 個」字裡選下一個。k=1 = 永遠選最高機率；k 越大 = 選擇越多元。</p><p><strong>Top-p（Nucleus Sampling）</strong>：把字依機率高到低排，挑「累積機率達 p」的那群字裡隨機選。p=0.9 = 從機率累計 90% 的子集裡選。實務上只要會調 Temperature 就 80% 夠用，Top-k 與 Top-p 主要是工程師調 API 才碰。</p></details><p data-kind="眉標">(05)</p><h2>圖像生成：<em>Diffusion Model</em> 是主流</h2><p>2022–2025 年圖像生成全面從 GAN 轉向 Diffusion。DALL-E 2、Midjourney、Stable Diffusion 都是 Diffusion 家族。考題 S2-Q11S2-Q13 必考。</p><section data-kind="重點"><section data-kind="重點"><p>💡</p></section><section data-kind="重點"><p><strong>Diffusion Model（擴散模型）</strong>= 從一張完全隨機的雜訊圖，<strong>慢慢去噪</strong>還原成清晰圖片的 AI 技術。<br/><br/>比喻 1「拍立得反向版」：拍立得拍完是「模糊 → 慢慢顯影成清晰」。Diffusion 反過來，AI 從雜訊慢慢去噪成你要的圖。<br/><br/>比喻 2「考古學家清化石」：化石被泥土包覆，考古學家一層層刷掉泥土。Diffusion 把雜訊當泥土，每一步「刷掉一點雜訊」，直到圖案浮現。</p></section></section><p data-kind="範例">生成式技術（考試正向選項）<br/>Diffusion Model — DALL-E 2 / Midjourney<br/>GAN — 早期生成（DALL-E 1 用過）<br/>VAE — 變分自編碼器<br/>Autoregressive — GPT 系列</p><p data-kind="範例">鑑別式技術（考試陷阱選項）<br/>CNN — 影像分類，看圖辨識<br/>VGG — CNN 經典架構（≠ 生成式）<br/>NLP — 處理文字（≠ 生成圖片）<br/>SVM — 分類器</p><details><summary>▶ 考題詳解 S2-Q11、S2-Q13（點開查看）</summary><figure data-kind="示意"><div class="fold-body">
+</div></figure></details><details><summary>▶ 補充：Top-k 與 Top-p（想多懂一點？）</summary><p><strong>Top-k Sampling</strong>：每次只從機率最高的「前 k 個」字裡選下一個。k=1 = 永遠選最高機率；k 越大 = 選擇越多元。</p><p><strong>Top-p（Nucleus Sampling）</strong>：把字依機率高到低排，挑「累積機率達 p」的那群字裡隨機選。p=0.9 = 從機率累計 90% 的子集裡選。實務上只要會調 Temperature 就 80% 夠用，Top-k 與 Top-p 主要是工程師調 API 才碰。</p></details><p data-kind="眉標">(05)</p><h2>圖像生成：<em>Diffusion Model</em> 是主流</h2><p>2022–2025 年圖像生成全面從 GAN 轉向 Diffusion。DALL-E 2、Midjourney、Stable Diffusion 都是 Diffusion 家族。考題 S2-Q11S2-Q13 必考。</p><section data-kind="重點"><p>💡
+<strong>Diffusion Model（擴散模型）</strong>= 從一張完全隨機的雜訊圖，<strong>慢慢去噪</strong>還原成清晰圖片的 AI 技術。<br/><br/>比喻 1「拍立得反向版」：拍立得拍完是「模糊 → 慢慢顯影成清晰」。Diffusion 反過來，AI 從雜訊慢慢去噪成你要的圖。<br/><br/>比喻 2「考古學家清化石」：化石被泥土包覆，考古學家一層層刷掉泥土。Diffusion 把雜訊當泥土，每一步「刷掉一點雜訊」，直到圖案浮現。
+</p></section><p data-kind="範例">生成式技術（考試正向選項）<br/>Diffusion Model — DALL-E 2 / Midjourney<br/>GAN — 早期生成（DALL-E 1 用過）<br/>VAE — 變分自編碼器<br/>Autoregressive — GPT 系列</p><p data-kind="範例">鑑別式技術（考試陷阱選項）<br/>CNN — 影像分類，看圖辨識<br/>VGG — CNN 經典架構（≠ 生成式）<br/>NLP — 處理文字（≠ 生成圖片）<br/>SVM — 分類器</p><details><summary>▶ 考題詳解 S2-Q11、S2-Q13（點開查看）</summary><figure data-kind="示意"><div class="fold-body">
 <div class="quiz-item">
 <div class="quiz-q"><span class="exam-badge">S2-Q11</span> DALL-E 2 生成各式逼真圖片，最關鍵應用技術為何？</div>
 <div class="quiz-opts">
@@ -833,7 +839,9 @@ figure[data-kind="示意"] li::before,figure[data-kind="互動"] li::before{cont
 <div class="prompt-desc">給 AI 看「像哪一個」的參考</div>
 <div class="prompt-ex">「例如：Q3 毛利率下降 3%，主因原料成本上升」</div>
 </div>
-</div></figure><section data-kind="重點"><section data-kind="重點"><p>💡</p></section><section data-kind="重點"><p>「點奶茶下單」白話比喻：<strong>角色</strong>=跟誰說（店員）；<strong>任務</strong>=要什麼（波霸奶茶）；<strong>格式</strong>=怎麼包裝（中杯、外帶）；<strong>範例</strong>=像哪一杯（跟你昨天那杯一樣）。</p></section></section><details><summary>▶ 考題詳解 S2-Q21【C】提示工程價值（點開查看）</summary><figure data-kind="示意"><div class="quiz-item">
+</div></figure><section data-kind="重點"><p>💡
+「點奶茶下單」白話比喻：<strong>角色</strong>=跟誰說（店員）；<strong>任務</strong>=要什麼（波霸奶茶）；<strong>格式</strong>=怎麼包裝（中杯、外帶）；<strong>範例</strong>=像哪一杯（跟你昨天那杯一樣）。
+</p></section><details><summary>▶ 考題詳解 S2-Q21【C】提示工程價值（點開查看）</summary><figure data-kind="示意"><div class="quiz-item">
 <div class="quiz-q"><span class="exam-badge">S2-Q21</span> 何種情境最能展現 Prompt Engineering 的價值？</div>
 <div class="quiz-opts">
 <div class="quiz-opt">(A) 模糊問題 + 確定答案 — AI 在賭，不是 Prompt Engineering</div>
@@ -855,7 +863,9 @@ figure[data-kind="示意"] li::before,figure[data-kind="互動"] li::before{cont
 <div class="quiz-opt">(D) 「用一句話簡要回答」— 反 CoT</div>
 </div>
 <div class="quiz-ans">記法：看到「逐步」「思考步驟」「step by step」→ CoT 答案。</div>
-</div></figure></details><p data-kind="眉標">(09)</p><h2>幻覺現象（<em>Hallucination</em>）</h2><section data-kind="重點"><section data-kind="重點"><p>⚠️</p></section><section data-kind="重點"><p><strong>Hallucination（幻覺現象）</strong>= AI <strong>一本正經地胡說八道</strong> — 文字看起來通順專業，但內容是虛構的（不存在的法規、捏造的人名、編造的數據）。<br/><br/>為什麼會幻覺？AI 是「用機率猜下一個字」的模型，不是「查資料庫」。當訓練資料沒看過的問題，它會「猜一個聽起來合理的答案」。</p></section></section><p data-kind="導言">真實案例</p><p data-kind="導言">美國一名律師 2023 年用 ChatGPT 寫法律訴狀，引用了 6 個「看起來真實」的判例 — 結果全部是 ChatGPT 編的，沒一個真實存在。律師被法院罰款。</p><p>怎麼避免幻覺？</p><table><tbody><tr><th>要求標註來源</th><td>搭配 S2-Q14：適當標註引用來源</td></tr><tr><th>人工查證重要事實</th><td>不要直接 copy 用，尤其法律、數據、人名</td></tr><tr><th>使用搜尋型 AI</th><td>Perplexity 會給連結，幻覺率較低</td></tr><tr><th>Zero-Retention + RAG</th><td>CH7 會詳細講，企業級解法</td></tr></tbody></table><details><summary>▶ 考題詳解 S2-Q30、S2-Q14（點開查看）</summary><figure data-kind="示意"><div class="fold-body">
+</div></figure></details><p data-kind="眉標">(09)</p><h2>幻覺現象（<em>Hallucination</em>）</h2><section data-kind="重點"><p>⚠️
+<strong>Hallucination（幻覺現象）</strong>= AI <strong>一本正經地胡說八道</strong> — 文字看起來通順專業，但內容是虛構的（不存在的法規、捏造的人名、編造的數據）。<br/><br/>為什麼會幻覺？AI 是「用機率猜下一個字」的模型，不是「查資料庫」。當訓練資料沒看過的問題，它會「猜一個聽起來合理的答案」。
+</p></section><p data-kind="導言">真實案例</p><p data-kind="導言">美國一名律師 2023 年用 ChatGPT 寫法律訴狀，引用了 6 個「看起來真實」的判例 — 結果全部是 ChatGPT 編的，沒一個真實存在。律師被法院罰款。</p><p>怎麼避免幻覺？</p><table><tbody><tr><th>要求標註來源</th><td>搭配 S2-Q14：適當標註引用來源</td></tr><tr><th>人工查證重要事實</th><td>不要直接 copy 用，尤其法律、數據、人名</td></tr><tr><th>使用搜尋型 AI</th><td>Perplexity 會給連結，幻覺率較低</td></tr><tr><th>Zero-Retention + RAG</th><td>CH7 會詳細講，企業級解法</td></tr></tbody></table><details><summary>▶ 考題詳解 S2-Q30、S2-Q14（點開查看）</summary><figure data-kind="示意"><div class="fold-body">
 <div class="quiz-item">
 <div class="quiz-q"><span class="exam-badge">S2-Q30</span> 用 AI 寫碳排政策報告，AI 給的「看起來通順、用詞專業」，但法規條文與企業名稱不存在。原因？</div>
 <div class="quiz-opts">
