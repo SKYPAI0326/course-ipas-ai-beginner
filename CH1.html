@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -634,7 +636,7 @@ figure[data-kind="示意"] .summary-num,figure[data-kind="互動"] .summary-num{
 <div class="outcome-item"><div class="outcome-dot"></div>說明 AI 治理 6 大核心原則：公平、透明、問責、可解釋、隱私、風險分級</div>
 <div class="outcome-item"><div class="outcome-dot"></div>認得歐盟 AIA 4 級風險分級，能判斷「社會信用評分」屬於哪一級</div>
 <div class="outcome-item"><div class="outcome-dot"></div>知道金融業 AI 出現族群偏差時，依指引的標準動線</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>0 基礎入口：AI、ML、DL、GenAI 到底什麼關係？</h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">「AI 就是 ChatGPT」是最常見的誤解。先把這張同心圓記住，後面每個章節都會回來對照這裡。</p><p>不同層次。先看這張同心圓：</p><figure data-kind="互動" data-value="CH1.html#1"><figure class="circle-figure">
+</div></figure><p data-kind="眉標">(01)</p><h2>0 基礎入口：AI、ML、DL、GenAI 到底什麼關係？</h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">「AI 就是 ChatGPT」是最常見的誤解。先把這張同心圓記住，後面每個章節都會回來對照這裡。</p><p>不同層次。先看這張同心圓：</p><figure data-kind="互動" data-value="CH1.html#1"><figure class="circle-figure">
 <svg aria-label="AI 包含 ML（機器學習），ML 包含 DL（深度學習），DL 包含 GenAI（生成式 AI）。GenAI 例：ChatGPT、DALL·E" role="img" viewbox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
 <circle cx="600" cy="450" fill="none" r="420" stroke="currentColor" stroke-width="1.6"></circle>
 <circle cx="600" cy="450" fill="none" r="320" stroke="currentColor" stroke-width="1.6"></circle>
@@ -655,7 +657,7 @@ figure[data-kind="示意"] .summary-num,figure[data-kind="互動"] .summary-num{
 <figcaption>AI ⊃ ML ⊃ DL ⊃ GenAI：四層同心關係。最外圈 AI 涵蓋全部 AI 技術，最內圈 GenAI 是 ChatGPT、DALL·E 等生成式工具。</figcaption>
 </figure></figure><h3>AI 人工智慧（最大圈）</h3><p>包含規則式 AI、ML、DL、GenAI 全部。只要是「讓機器模擬人類智慧」的技術都算。</p><h3>ML 機器學習（AI 的子集）</h3><p>不靠人工寫規則，從資料學規律。「機器從資料中自動找出規則」就是 ML。</p><h3>DL 深度學習（ML 的子集）</h3><p>用多層神經網路自動學特徵。2012 年 AlexNet 開啟現代深度學習時代。</p><h3>GenAI 生成式 AI（DL 的子集）</h3><p>會生成新內容（文字、圖、聲音）。ChatGPT 屬最內圈，也同時屬於 DL、ML、AI。</p><section data-kind="重點"><p>💡
 <strong>記憶技巧</strong>：一個東西可以同時屬於多層。ChatGPT 同時是 GenAI ✓、DL ✓、ML ✓、AI ✓。但不是所有 ML 都是 DL（線性迴歸是 ML，不是 DL）。
-</p></section><p data-kind="眉標">(02)</p><h2>1.1 AI 的定義與三大類型</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">人工智慧（AI） = 模擬人類智慧的技術，讓機器能執行原本需要人類智慧才能完成的任務（學習、推理、解決問題、感知環境）。</p><p>「人類智慧」涵蓋很多面向。AI 不是要做出「全能機器人」，而是把這些能力逐項用機器實現：</p><table>
+</p></section><p data-kind="眉標">(02)</p><h2>1.1 AI 的定義與三大類型</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">人工智慧（AI） = 模擬人類智慧的技術，讓機器能執行原本需要人類智慧才能完成的任務（學習、推理、解決問題、感知環境）。</p><p>「人類智慧」涵蓋很多面向。AI 不是要做出「全能機器人」，而是把這些能力逐項用機器實現：</p><table>
 <thead>
 <tr><th>人類能力</th><th>AI 對應技術</th><th>商業應用</th></tr>
 </thead>
@@ -688,7 +690,7 @@ figure[data-kind="示意"] .summary-num,figure[data-kind="互動"] .summary-num{
 <summary>展開詳解</summary>
 <div class="ans-body"><strong>答：B。</strong>AI 是廣泛領域，涵蓋機器學習、深度學習、專家系統、NLP、CV，已成功應用於金融、醫療、製造、零售等多個產業。「僅限結構化數據」（A 錯）、「僅限學術」（C 錯）、「不能用於金融」（D 錯）都是把 AI 範圍縮得太小。</div>
 </details>
-</div></figure><p data-kind="眉標">(03)</p><h2>1.2 AI 演進史：從圖靈測試到生成式 AI</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">AI 從 1950 年圖靈測試開始已演進 70 多年，經歷<strong>規則式 AI → 機器學習 → 深度學習 → 生成式 AI</strong> 4 個大階段。</p><table>
+</div></figure><p data-kind="眉標">(03)</p><h2>1.2 AI 演進史：從圖靈測試到生成式 AI</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">AI 從 1950 年圖靈測試開始已演進 70 多年，經歷<strong>規則式 AI → 機器學習 → 深度學習 → 生成式 AI</strong> 4 個大階段。</p><table>
 <thead>
 <tr><th>年代</th><th>事件</th><th>為什麼重要</th></tr>
 </thead>
@@ -710,7 +712,7 @@ figure[data-kind="示意"] .summary-num,figure[data-kind="互動"] .summary-num{
 <div class="term-label">術語解釋</div>
 <div class="term-name">ImageNet 與 AlexNet（高頻考點）</div>
 <div class="term-body"><strong>ImageNet</strong>：史丹佛建立的大型圖片資料集（百萬張標註圖）。<br/><strong>AlexNet</strong>：2012 年 Hinton 團隊提出的 CNN 架構，在 ImageNet 競賽以大幅領先奪冠——<strong>這是現代深度學習時代的起點</strong>。後來的 ResNet、GPT、Stable Diffusion 都是這條路徑的延伸。</div>
-</div></figure><p data-kind="眉標">(04)</p><h2>1.3 AI 三大流派初步介紹</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">AI 三大流派 = <strong>鑑別式（判斷現有資料）/ 生成式（創造新資料）/ 強化式（試錯學最佳策略）</strong>。本章只做初步介紹，深入留 CH3 與 CH4。</p><h3>① 鑑別式 AI（Discriminative AI）</h3><p><strong>白話</strong>：給我一份輸入，告訴我這是什麼類別。<br/><strong>舉例</strong>：給一張圖 → 是貓還是狗？/給一封信 → 是垃圾還是正常？<br/><strong>代表模型</strong>：邏輯迴歸、SVM、決策樹、CNN（圖像辨識用）</p><h3>② 生成式 AI（Generative AI）</h3><p><strong>白話</strong>：給我一個提示，生成新內容。<br/><strong>舉例</strong>：寫一首詩、畫一張貓圖、合成一段語音。<br/><strong>代表模型</strong>：GAN、VAE、Diffusion、Transformer（GPT 家族）</p><h3>③ 強化式學習（Reinforcement Learning, RL）</h3><p><strong>白話</strong>：在環境中試錯，根據獎勵調整策略。<br/><strong>舉例</strong>：AlphaGo 下圍棋（贏給獎勵、輸給懲罰）/自動駕駛。<br/><strong>跟前兩者最大差別</strong>：不給「正確答案」，而給「行動結果好不好」。</p><table>
+</div></figure><p data-kind="眉標">(04)</p><h2>1.3 AI 三大流派初步介紹</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">AI 三大流派 = <strong>鑑別式（判斷現有資料）/ 生成式（創造新資料）/ 強化式（試錯學最佳策略）</strong>。本章只做初步介紹，深入留 CH3 與 CH4。</p><h3>① 鑑別式 AI（Discriminative AI）</h3><p><strong>白話</strong>：給我一份輸入，告訴我這是什麼類別。<br/><strong>舉例</strong>：給一張圖 → 是貓還是狗？/給一封信 → 是垃圾還是正常？<br/><strong>代表模型</strong>：邏輯迴歸、SVM、決策樹、CNN（圖像辨識用）</p><h3>② 生成式 AI（Generative AI）</h3><p><strong>白話</strong>：給我一個提示，生成新內容。<br/><strong>舉例</strong>：寫一首詩、畫一張貓圖、合成一段語音。<br/><strong>代表模型</strong>：GAN、VAE、Diffusion、Transformer（GPT 家族）</p><h3>③ 強化式學習（Reinforcement Learning, RL）</h3><p><strong>白話</strong>：在環境中試錯，根據獎勵調整策略。<br/><strong>舉例</strong>：AlphaGo 下圍棋（贏給獎勵、輸給懲罰）/自動駕駛。<br/><strong>跟前兩者最大差別</strong>：不給「正確答案」，而給「行動結果好不好」。</p><table>
 <thead>
 <tr><th>你的問題</th><th>用哪一派？</th></tr>
 </thead>
@@ -721,7 +723,7 @@ figure[data-kind="示意"] .summary-num,figure[data-kind="互動"] .summary-num{
 <tr><td>「自動駕駛在路上避障」</td><td>強化式（決策）+ 鑑別式（環境感知）</td></tr>
 <tr><td>「醫療影像補資料 + 訓練分類器」</td><td>生成式（補資料）+ 鑑別式（分類）</td></tr>
 </tbody>
-</table><p data-kind="眉標">(05)</p><h2>1.4 AI 治理：為什麼需要、6 大原則、誰負責</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">AI 治理 = 在<strong>設計 → 部署 → 監控</strong>全流程，確保 AI 系統公平、透明、可解釋、可問責、保護隱私、風險可控。</p><p><strong>為什麼需要治理？</strong>因為 AI 會學會資料中的偏見（種族、性別、年齡歧視）、做出無法解釋的決策（黑箱問題）、被惡意利用（Deepfake、釣魚信）、侵犯隱私（個資外洩）。歷史案例：</p><section data-kind="重點"><p>📋
+</table><p data-kind="眉標">(05)</p><h2>1.4 AI 治理：為什麼需要、6 大原則、誰負責</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">AI 治理 = 在<strong>設計 → 部署 → 監控</strong>全流程，確保 AI 系統公平、透明、可解釋、可問責、保護隱私、風險可控。</p><p><strong>為什麼需要治理？</strong>因為 AI 會學會資料中的偏見（種族、性別、年齡歧視）、做出無法解釋的決策（黑箱問題）、被惡意利用（Deepfake、釣魚信）、侵犯隱私（個資外洩）。歷史案例：</p><section data-kind="重點"><p>📋
 
  美國某銀行的信用評分模型對黑人申請者預測利率較高（種族偏見）。<br/>
  某 HR 履歷篩選 AI 對女性應徵者打較低分（性別偏見，已被撤回）。<br/>
@@ -768,7 +770,7 @@ figure[data-kind="示意"] .summary-num,figure[data-kind="互動"] .summary-num{
 <summary>展開詳解</summary>
 <div class="ans-body"><strong>答：A。</strong>開發者承擔主要責任（設計時就要考量倫理、偏見、安全）。B 錯：使用者要負合理使用責任，但不是首要責任歸屬。C 錯：AI 系統不是法律主體，無法承擔責任。D 錯：政府制定規範，但不是 AI 系統行為的直接負責人。<br/><strong>記法</strong>：誰做這個 AI，誰就要對它的行為負責。</div>
 </details>
-</div></figure><p data-kind="眉標">(06)</p><h2>1.5 歐盟 AIA 風險分級</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">歐盟《人工智慧法》（AI Act, AIA）把 AI 應用分成 4 個風險等級：<strong>不可接受 / 高 / 有限 / 低</strong>，分級越高、規範越嚴。</p><table>
+</div></figure><p data-kind="眉標">(06)</p><h2>1.5 歐盟 AIA 風險分級</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">歐盟《人工智慧法》（AI Act, AIA）把 AI 應用分成 4 個風險等級：<strong>不可接受 / 高 / 有限 / 低</strong>，分級越高、規範越嚴。</p><table>
 <thead>
 <tr><th>等級</th><th>英文</th><th>規範</th><th>舉例</th></tr>
 </thead>
@@ -817,7 +819,7 @@ figure[data-kind="示意"] .summary-num,figure[data-kind="互動"] .summary-num{
 <summary>展開詳解</summary>
 <div class="ans-body"><strong>答：A。</strong>社會信用評分 = 政府對全民打分，嚴重侵害人權與自由 → 不可接受。公眾場所遠程生物辨識（特定情境）= 大規模監控、隱私風險極高 → 不可接受。兩者都被歐盟 AIA 列為<strong>完全禁止</strong>等級。<br/><strong>記法</strong>：「會把人變成被控制的數字」「無差別大規模監控」→ 不可接受。</div>
 </details>
-</div></figure><p data-kind="眉標">(07)</p><h2>1.6 金融業 AI 指引：出現偏差時怎麼做</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">金管會發布的《金融業運用人工智慧（AI）指引》規定：AI 模型出現族群間預測差異時，標準動線是<strong>啟動人工覆核 + 持續監控</strong>，不要急著重訓或等法規修正。</p><p><strong>情境</strong>：某金融機構已上線 AI 信用評分模型，被客戶投訴對某族群預測結果不公。確認族群間有顯著差異後，正確處置動線為：</p><section data-kind="重點"><p>📋
+</div></figure><p data-kind="眉標">(07)</p><h2>1.6 金融業 AI 指引：出現偏差時怎麼做</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">金管會發布的《金融業運用人工智慧（AI）指引》規定：AI 模型出現族群間預測差異時，標準動線是<strong>啟動人工覆核 + 持續監控</strong>，不要急著重訓或等法規修正。</p><p><strong>情境</strong>：某金融機構已上線 AI 信用評分模型，被客戶投訴對某族群預測結果不公。確認族群間有顯著差異後，正確處置動線為：</p><section data-kind="重點"><p>📋
 
 <strong>第一步（立即）</strong>：啟動<strong>人工覆核機制</strong>——由風控/合規人員介入審查疑義案件。<br/>
 <strong>同時</strong>：持續監控族群間預測效果，蒐集偏誤資料。<br/>
@@ -844,7 +846,7 @@ figure[data-kind="示意"] .summary-num,figure[data-kind="互動"] .summary-num{
 <summary>展開詳解</summary>
 <div class="ans-body"><strong>答：B。</strong>A 錯：未釐清原因前重訓可能複製或放大偏差；應先覆核找出原因。B 正解：金融業指引明定「先人工介入 + 持續監控」為標準動線。C 錯：客戶權益持續受損，等法規違反公平性原則。D 錯：「先審視再決定」太被動，指引要求<strong>主動啟動</strong>人工覆核機制。<br/><strong>記法</strong>：金融業 AI 出包，先「<strong>人</strong>」進場，不要急著動「<strong>模型</strong>」。</div>
 </details>
-</div></figure><p data-kind="眉標">(08)</p><h2>觀念補充（延伸理解）</h2><p data-kind="導言">這一節是什麼</p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><figure data-kind="示意"><div class="transcript-header">
+</div></figure><p data-kind="眉標">(08)</p><h2>觀念補充（延伸理解）</h2><p data-kind="眉標">這一節是什麼</p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><figure data-kind="示意"><div class="transcript-header">
 <span class="transcript-topic">AI 三波是「進度」不是「強弱」</span>
 </div></figure><figure data-kind="示意"><div class="transcript-body">規則式 AI / 機器學習 / 深度學習不是 1 &lt; 2 &lt; 3，第二代到現在還有人用、第一代規則式系統也還有參考價值。它們各有特點——<strong>規則式邏輯明確、可解釋性最高</strong>（規則人寫的，自己當然知道在幹嘛）；<strong>生成式 AI（深度學習主流）反而可解釋性低</strong>，「為什麼會這樣判」連工程師都不一定講得出來。考試常出的「可解釋性 vs 學習能力」對立是這條的延伸——越能自動學習，反而越難解釋為什麼。</div></figure><figure data-kind="示意"><div class="transcript-header">
 <span class="transcript-topic">機器學習 vs 深度學習一句話差異</span>

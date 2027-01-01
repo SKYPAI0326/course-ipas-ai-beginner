@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -629,7 +631,7 @@ figure[data-kind="示意"] .transcript-body,figure[data-kind="互動"] .transcri
 <div class="outcome-item">能正確對應 ETL 三步驟，並判斷「拼字不一致」屬哪個步驟</div>
 <div class="outcome-item">能區分「正規化（資料）」與「正則化（模型）」這組最危險的混淆點</div>
 <div class="outcome-item">能用 Z-score 回答異常檢測題，並用 PCA 回答降維題</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>先把資料想成「整理倉庫」</h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">整個 CH2 是「資料側」的基礎，CH3 才是「模型側」。如果資料本身有問題，再好的模型也沒用。本章六個小節對應「整理倉庫」的六個步驟，只要記住這個比喻，就不會迷路。</p><p>在進入正式名詞前，先建立一個直覺：<strong>資料處理 = 把雜亂無章的倉庫，整理成可以快速找到東西的貨架。</strong></p><table>
+</div></figure><p data-kind="眉標">(01)</p><h2>先把資料想成「整理倉庫」</h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">整個 CH2 是「資料側」的基礎，CH3 才是「模型側」。如果資料本身有問題，再好的模型也沒用。本章六個小節對應「整理倉庫」的六個步驟，只要記住這個比喻，就不會迷路。</p><p>在進入正式名詞前，先建立一個直覺：<strong>資料處理 = 把雜亂無章的倉庫，整理成可以快速找到東西的貨架。</strong></p><table>
 <thead>
 <tr><th>倉庫整理的階段</th><th>對應到資料的工作</th><th>本章小節</th></tr>
 </thead>
@@ -643,7 +645,7 @@ figure[data-kind="示意"] .transcript-body,figure[data-kind="互動"] .transcri
 </tbody>
 </table><section data-kind="重點"><p>💡
 <strong>0 基礎友善承諾</strong>：本章不要求你會程式、不要求你會數學，所有公式都用比喻說明。目標只有一個 — 讓你看懂題目選項，選出對的答案。
-</p></section><p data-kind="眉標">(02)</p><h2>2.1 資料的種類與來源</h2><section data-kind="重點"><p>名詞定義</p></section><section data-kind="重點"><p><strong>資料（Data）</strong>：任何「電腦看得懂、可以存起來、之後可以拿來分析」的東西。文字、數字、圖片、聲音、影片都算。</p></section><p>考試最常用的分類有三種，請記住這張對照表：</p><table>
+</p></section><p data-kind="眉標">(02)</p><h2>2.1 資料的種類與來源</h2><p data-kind="眉標">名詞定義</p><section data-kind="重點"><p><strong>資料（Data）</strong>：任何「電腦看得懂、可以存起來、之後可以拿來分析」的東西。文字、數字、圖片、聲音、影片都算。</p></section><p>考試最常用的分類有三種，請記住這張對照表：</p><table>
 <thead>
 <tr><th>類型</th><th>白話定義</th><th>工作上看過的例子</th><th>常見儲存方式</th></tr>
 </thead>
@@ -735,7 +737,7 @@ figure[data-kind="示意"] .transcript-body,figure[data-kind="互動"] .transcri
 <div class="quiz-opt">(D) 將離群值全數轉換為中位數，避免影響平均計算</div>
 </div>
 <div class="quiz-ans"><strong>詳解</strong>：題目提示「目標是識別高價值客戶」— 這意味著「明顯高於其他人」的資料點正是我們<strong>要找的對象</strong>，不能刪。核心原則：<strong>業務目標決定處理方式</strong>，不是「看到離群值就丟」。</div>
-</div></figure></details><p data-kind="眉標">(04)</p><h2>2.3 ETL 流程：把資料從 A 倉搬到 B 倉</h2><section data-kind="重點"><p>名詞定義</p></section><section data-kind="重點"><p><strong>ETL（Extract, Transform, Load）</strong>：萃取、轉換、載入。白話 — 把多個地方的資料<strong>抓下來、整理一致、放到中央資料庫</strong>的標準三步驟流程。</p></section><table>
+</div></figure></details><p data-kind="眉標">(04)</p><h2>2.3 ETL 流程：把資料從 A 倉搬到 B 倉</h2><p data-kind="眉標">名詞定義</p><section data-kind="重點"><p><strong>ETL（Extract, Transform, Load）</strong>：萃取、轉換、載入。白話 — 把多個地方的資料<strong>抓下來、整理一致、放到中央資料庫</strong>的標準三步驟流程。</p></section><table>
 <thead>
 <tr><th>步驟</th><th>中文</th><th>做什麼</th><th>想像場景</th></tr>
 </thead>
@@ -828,7 +830,7 @@ figure[data-kind="示意"] .transcript-body,figure[data-kind="互動"] .transcri
 <div class="quiz-opt">(D) 中位數數值高，品質良率較高</div>
 </div>
 <div class="quiz-ans"><strong>詳解</strong>：標準差 = 分散程度。標準差<strong>大</strong> → 產品的尺寸 / 重量 / 良率忽高忽低 → 製程不穩定。廠長在意的不是「平均做得好不好」，而是「穩不穩」。六標準差（Six Sigma）品管系統就以標準差為核心指標。</div>
-</div></figure></details><p data-kind="眉標">(07)</p><h2>2.5 異常檢測：找出不對勁的資料</h2><section data-kind="重點"><p>名詞定義</p></section><section data-kind="重點"><p><strong>Z-score</strong>：白話 — 「這個數值離平均<strong>幾個標準差</strong>？」計算方式：Z = (數值 - 平均) / 標準差。不用記公式，記住用途即可。</p></section><p>判斷規則（業界常用）：</p><ul>
+</div></figure></details><p data-kind="眉標">(07)</p><h2>2.5 異常檢測：找出不對勁的資料</h2><p data-kind="眉標">名詞定義</p><section data-kind="重點"><p><strong>Z-score</strong>：白話 — 「這個數值離平均<strong>幾個標準差</strong>？」計算方式：Z = (數值 - 平均) / 標準差。不用記公式，記住用途即可。</p></section><p>判斷規則（業界常用）：</p><ul>
 <li>|Z| &gt; 3 → 視為<strong>極端離群值</strong>（出現機率 &lt; 0.3%）</li>
 <li>|Z| &gt; 2 → 視為<strong>輕微離群值</strong>（出現機率 &lt; 5%）</li>
 <li>|Z| ≤ 2 → 視為「正常範圍」</li>
@@ -843,7 +845,7 @@ figure[data-kind="示意"] .transcript-body,figure[data-kind="互動"] .transcri
 <div class="quiz-ans"><strong>詳解</strong>：(A) Z-score 是<strong>量化異常程度</strong>的標準工具。(B) 眾數適合類別資料，不是用來判斷數值極端性。(C) PCA 是降維技術，不是異常檢測。(D) 直接替換 = 假設它是錯的，但題目要的是「判斷是否異常」，順序顛倒了。</div>
 </div></figure></details><section data-kind="重點"><p>📝
 <strong>IQR 法補充</strong>：另一種找離群值的方式是四分位距（IQR）。任何小於 Q1 - 1.5 × IQR 或大於 Q3 + 1.5 × IQR 的值視為離群值。IQR 法不假設資料是常態分布，比 Z-score 適用範圍更廣。<br/>初級考試只需記得：「<strong>Z-score 找離群值，最常用</strong>」。
-</p></section><p data-kind="眉標">(08)</p><h2>2.6 大數據 5V 特性 + PCA 降維</h2><section data-kind="重點"><p>名詞定義</p></section><section data-kind="重點"><p><strong>大數據（Big Data）</strong>：量太多、變太快、種類太雜，傳統資料庫處理不來的資料。</p></section><table>
+</p></section><p data-kind="眉標">(08)</p><h2>2.6 大數據 5V 特性 + PCA 降維</h2><p data-kind="眉標">名詞定義</p><section data-kind="重點"><p><strong>大數據（Big Data）</strong>：量太多、變太快、種類太雜，傳統資料庫處理不來的資料。</p></section><table>
 <thead>
 <tr><th>V</th><th>中文</th><th>白話</th><th>例子</th></tr>
 </thead>
@@ -865,7 +867,7 @@ iPAS 學習指引內主要強調 4V（量、速、多樣、價值），出題時
 <div class="quiz-opt correct">(D) 資料存儲位置固定 ✓</div>
 </div>
 <div class="quiz-ans"><strong>詳解</strong>：A = Volume、B = Velocity、C = Variety，都是 5V 之一。D「儲存位置固定」反而違背大數據特性 — 大數據通常分散在雲端、地端、各種來源，沒辦法集中固定存放。</div>
-</div></figure></details><section data-kind="重點"><p>名詞定義</p></section><section data-kind="重點"><p><strong>PCA（Principal Component Analysis，主成分分析）</strong>：「找出資料中最重要的幾個方向，用這幾個新欄位代替原本一大堆欄位」。屬於非監督式學習，是降維最常考的方法。</p></section><p><strong>比喻</strong>：原本要描述一個人需要 100 個欄位（身高、體重、年齡、薪水⋯），PCA 會幫你找出「最能區分人與人不同」的 3–5 個綜合指標，用這幾個新指標就能保留 90% 資訊，剩下 95 個欄位可以丟。</p><details><summary>樣題 S1-Q27（答 A）— 必考題，展開查看詳解</summary><figure data-kind="示意"><div class="quiz-item">
+</div></figure></details><p data-kind="眉標">名詞定義</p><section data-kind="重點"><p><strong>PCA（Principal Component Analysis，主成分分析）</strong>：「找出資料中最重要的幾個方向，用這幾個新欄位代替原本一大堆欄位」。屬於非監督式學習，是降維最常考的方法。</p></section><p><strong>比喻</strong>：原本要描述一個人需要 100 個欄位（身高、體重、年齡、薪水⋯），PCA 會幫你找出「最能區分人與人不同」的 3–5 個綜合指標，用這幾個新指標就能保留 90% 資訊，剩下 95 個欄位可以丟。</p><details><summary>樣題 S1-Q27（答 A）— 必考題，展開查看詳解</summary><figure data-kind="示意"><div class="quiz-item">
 <div class="quiz-q">一位資料分析師希望減少輸入特徵的維度，以提升模型運算效率，並觀察變數間潛在的整體結構關係。若欲保留最大資訊量、同時減少特徵數量，下列哪一項方法最適合？</div>
 <div class="quiz-opts">
 <div class="quiz-opt correct">(A) 套用主成分分析（PCA）以擷取主要變異方向並轉換新變數 ✓</div>
@@ -874,7 +876,7 @@ iPAS 學習指引內主要強調 4V（量、速、多樣、價值），出題時
 <div class="quiz-opt">(D) 以 ETL 技術移除空值欄位並改儲存為 JSON 格式</div>
 </div>
 <div class="quiz-ans"><strong>詳解</strong>：題目兩個關鍵詞「<strong>減少維度</strong>」+「<strong>保留最大資訊量</strong>」→ PCA 的標準定義。(B) 離散化把連續變數變類別，不是降維。(C) 標準化縮到同尺度，不改欄位數。(D) 格式轉換，跟降維無關。<br/><strong>記法</strong>：看到「降維 + 保留資訊」就選 PCA。</div>
-</div></figure></details><p data-kind="眉標">(09)</p><h2>2.8 資料隱私與安全：<em>AI 不是拿到資料就能用</em></h2><p data-kind="導言">對應考點</p><p data-kind="導言">科目一細項 2.3，影響 S2-Q9（個資跨境）/ S2-Q18（Zero-Retention）/ S2-Q26（權限合規）/ S2-Q31（Zero Trust）4 題迂迴考點。</p><p>拿到資料不代表可以用。使用資料前，必須先回答三個問題：</p><ul>
+</div></figure></details><p data-kind="眉標">(09)</p><h2>2.8 資料隱私與安全：<em>AI 不是拿到資料就能用</em></h2><p data-kind="眉標">對應考點</p><p data-kind="導言">科目一細項 2.3，影響 S2-Q9（個資跨境）/ S2-Q18（Zero-Retention）/ S2-Q26（權限合規）/ S2-Q31（Zero Trust）4 題迂迴考點。</p><p>拿到資料不代表可以用。使用資料前，必須先回答三個問題：</p><ul>
 <li>這份資料<strong>能不能識別到人</strong>？</li>
 <li>這份資料<strong>能不能合法用</strong>在 AI 訓練 / 分析？</li>
 <li>分享出去後，有沒有辦法<strong>降低還原個資的風險</strong>？</li>
@@ -926,7 +928,7 @@ iPAS 學習指引內主要強調 4V（量、速、多樣、價值），出題時
 <li><strong>S2-Q18</strong>：第三方 AI API 應啟用 Zero-Retention 模式</li>
 <li><strong>S2-Q26</strong>：資料安全最重要考量是「權限控管與合規要求」</li>
 <li><strong>S2-Q31</strong>：Zero Trust Architecture 用於管理隱私風險</li>
-</ul><p data-kind="眉標">(10)</p><h2>觀念補充（延伸理解）</h2><p data-kind="導言">這一節是什麼</p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><figure data-kind="示意"><div class="transcript-header">
+</ul><p data-kind="眉標">(10)</p><h2>觀念補充（延伸理解）</h2><p data-kind="眉標">這一節是什麼</p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><figure data-kind="示意"><div class="transcript-header">
 <span class="transcript-topic">資料蒐集佔整個 AI 專案 4–6 成的力</span>
 </div></figure><figure data-kind="示意"><div class="transcript-body">訓練模型時最花時間不是模型本身，是「資料蒐集 + 清洗」這兩件事。資料蒐集要 concern 兩個點：(1) <strong>偏差</strong>——例：以前西方人臉孔資料集多、亞洲臉孔少，做出來的情緒辨識在亞洲就特別爛；(2) <strong>代表性</strong>——例：銀行升職資料女性少，AI 就會把女性都排除，所以要刻意把女性樣本放多一點、男性壓低一點，達成「資料平衡」。問卷發放也是同樣概念——問男生「這個名牌包吸不吸引你」是無效資料。</div></figure><figure data-kind="示意"><div class="transcript-header">
 <span class="transcript-topic">標準化的隱藏陷阱：性別代碼</span>

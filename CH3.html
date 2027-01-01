@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -638,7 +640,7 @@ figure[data-kind="示意"] td,figure[data-kind="互動"] td{padding:12px 14px;bo
 <div class="outcome-item">能解釋精確率（怕誤報）vs 召回率（怕漏報）的使用場景</div>
 <div class="outcome-item">記住 S1-Q22 答案是 C（迴歸分析），不是 D（隨機森林是常見特徵選取方法）</div>
 <div class="outcome-item">能說出 K-means 的四大限制，特別是「不適合類別資料」</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>先把機器學習想成「教小孩做事」</h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">CH3 是 CH2「乾淨資料」的下一步。你在 CH2 把資料整理好之後，就是要餵給機器學習模型。本章 13 題覆蓋全試卷最大比例，每一題都直接影響成績，請特別專心。</p><section data-kind="重點"><p>名詞定義</p></section><section data-kind="重點"><p><strong>機器學習（Machine Learning, ML）</strong>：「讓電腦從大量資料裡，自己找規律」，不需要工程師寫死規則。</p></section><table>
+</div></figure><p data-kind="眉標">(01)</p><h2>先把機器學習想成「教小孩做事」</h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">CH3 是 CH2「乾淨資料」的下一步。你在 CH2 把資料整理好之後，就是要餵給機器學習模型。本章 13 題覆蓋全試卷最大比例，每一題都直接影響成績，請特別專心。</p><p data-kind="眉標">名詞定義</p><section data-kind="重點"><p><strong>機器學習（Machine Learning, ML）</strong>：「讓電腦從大量資料裡，自己找規律」，不需要工程師寫死規則。</p></section><table>
 <thead>
 <tr><th>傳統程式</th><th>機器學習</th></tr>
 </thead>
@@ -928,7 +930,7 @@ figure[data-kind="示意"] td,figure[data-kind="互動"] td{padding:12px 14px;bo
 <div class="quiz-opt">(D) 測試模型的容錯能力</div>
 </div>
 <div class="quiz-ans"><strong>詳解</strong>：(A) 交叉驗證<strong>反而會變慢</strong>（要跑 K 次）。(B) 跟線性可分性無關。(C) 透過多次切分平均，能更穩定地評估泛化能力，降低過擬合風險。(D) 容錯能力是另一回事。<br/><strong>定義</strong>：把資料切成 K 份，輪流當測試集，跑 K 次取平均。</div>
-</div></figure></details><p data-kind="眉標">(07)</p><h2>3.8 特徵選取 — S1-Q22 必考陷阱</h2><section data-kind="重點"><p><strong>⚠️ S1-Q22 是全章最容易答錯的題目。答案是 C（迴歸分析），不是 D。</strong>很多學員誤選 D（隨機森林），但隨機森林透過特徵重要度可以輔助特徵選取，是常見方法，不能選。</p></section><section data-kind="重點"><p>名詞定義</p></section><section data-kind="重點"><p><strong>特徵選取（Feature Selection）</strong>：從一堆欄位中挑出對預測最有用的幾個。跟 PCA 的差別：PCA 是把欄位「轉換」成新欄位；特徵選取是「從原欄位中挑」。</p></section><table>
+</div></figure></details><p data-kind="眉標">(07)</p><h2>3.8 特徵選取 — S1-Q22 必考陷阱</h2><section data-kind="重點"><p><strong>⚠️ S1-Q22 是全章最容易答錯的題目。答案是 C（迴歸分析），不是 D。</strong>很多學員誤選 D（隨機森林），但隨機森林透過特徵重要度可以輔助特徵選取，是常見方法，不能選。</p></section><p data-kind="眉標">名詞定義</p><section data-kind="重點"><p><strong>特徵選取（Feature Selection）</strong>：從一堆欄位中挑出對預測最有用的幾個。跟 PCA 的差別：PCA 是把欄位「轉換」成新欄位；特徵選取是「從原欄位中挑」。</p></section><table>
 <thead>
 <tr><th>方法</th><th>類別</th><th>白話</th><th>是否為特徵選取</th></tr>
 </thead>
@@ -949,7 +951,7 @@ figure[data-kind="示意"] td,figure[data-kind="互動"] td{padding:12px 14px;bo
 <div class="quiz-opt">(D) 隨機森林（Random Forest）</div>
 </div>
 <div class="quiz-ans"><strong>詳解</strong>：(A) Pearson 是 Filter Methods 的經典代表，<strong>是</strong>特徵選取技術。(B) PCA 是廣義特徵工程，<strong>是</strong>常見方法。(C) <strong>迴歸分析是預測模型，不是特徵選取技術。這是正解。</strong> (D) 隨機森林透過特徵重要度（Feature Importance）<strong>輔助</strong>特徵選取，<strong>是</strong>常見方法。<br/><br/><strong>一句話記法：「迴歸是預測，不是選特徵」</strong>。千萬不要記成「隨機森林不是特徵選取技術」— 那是錯的。</div>
-</div></figure></details><p data-kind="眉標">(08)</p><h2>3.9 NLP 與神經網路基礎</h2><section data-kind="重點"><p>名詞定義</p></section><section data-kind="重點"><p><strong>NLP（Natural Language Processing，自然語言處理）</strong>：讓電腦理解與生成人類語言的技術。典型應用：機器翻譯、情感分析、文本分類、聊天機器人、語音辨識。</p></section><details><summary>樣題 S1-Q19（答 B）+ S1-Q25（答 B）— NLP 與神經網路</summary><figure data-kind="示意"><div class="quiz-item">
+</div></figure></details><p data-kind="眉標">(08)</p><h2>3.9 NLP 與神經網路基礎</h2><p data-kind="眉標">名詞定義</p><section data-kind="重點"><p><strong>NLP（Natural Language Processing，自然語言處理）</strong>：讓電腦理解與生成人類語言的技術。典型應用：機器翻譯、情感分析、文本分類、聊天機器人、語音辨識。</p></section><details><summary>樣題 S1-Q19（答 B）+ S1-Q25（答 B）— NLP 與神經網路</summary><figure data-kind="示意"><div class="quiz-item">
 <div class="quiz-q">S1-Q19：銀行想建立聊天機器人，可透過下列哪一種領域技術來達成？</div>
 <div class="quiz-opts">
 <div class="quiz-opt">(A) 資料庫管理技術</div>
@@ -967,7 +969,7 @@ figure[data-kind="示意"] td,figure[data-kind="互動"] td{padding:12px 14px;bo
 <div class="quiz-opt">(D) 神經網路不需要大量數據支援</div>
 </div>
 <div class="quiz-ans"><strong>詳解</strong>：(A) 神經網路<strong>正擅長</strong>非線性，反向錯誤。(B) 多層結構自動學習特徵 = 深度學習核心特徵。(C) 神經網路可同時做迴歸與分類。(D) 神經網路<strong>需要大量資料</strong>才能訓練好。</div>
-</div></figure></details><p data-kind="眉標">(09)</p><h2>觀念補充（延伸理解）</h2><p data-kind="導言">這一節是什麼</p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><figure data-kind="示意"><div class="transcript-header">
+</div></figure></details><p data-kind="眉標">(09)</p><h2>觀念補充（延伸理解）</h2><p data-kind="眉標">這一節是什麼</p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><figure data-kind="示意"><div class="transcript-header">
 <span class="transcript-badge">補充</span>
 <span class="transcript-topic">監督式 / 非監督式 / 強化學習三模式記憶法</span>
 </div></figure><figure data-kind="示意"><div class="transcript-body">監督式 = 「有人在看著他」（給 Y 標籤，例：垃圾郵件二分類、房價迴歸）。非監督式 = 沒有明確標籤，做分群（例：RFM 八種客群—消費金額 / 頻率 / 最近時間，2×2×2）。強化學習 = 策略型、有獎勵分數、最後拿最高分（例：圍棋一步累積到最後勝率）。<br/><br/><strong>重要區分</strong>：分類（有明確類別 = 資源回收、寶特瓶 / 紙類）vs 分群（看起來像就分一群 = 國際班按長相分歐美 vs 亞洲）——監督式才能做「分類」、非監督式只能做「分群」。AlphaGo 就是強化學習，它在圍棋網站打到頂用了 3 個月（人類要 6–7 年）。</div></figure><figure data-kind="示意"><div class="transcript-header">

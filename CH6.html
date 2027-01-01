@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -635,7 +637,7 @@ figure[data-kind="示意"] li::before,figure[data-kind="互動"] li::before{cont
 <div class="outcome-item">答得出 10 大類別與代表工具，分得清哪個工具做哪類事</div>
 <div class="outcome-item">答得出 Prompt Engineering 的 4 個結構元素，寫出有效提示詞</div>
 <div class="outcome-item">辨識「幻覺現象（Hallucination）」並知道 Temperature 設定的判題規則</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>章首守則：主線 + 補充<em>雙軌分層</em></h2><p data-kind="導言">為什麼要分層</p><p data-kind="導言">本章名詞密集（Temperature、Top-k、Diffusion、CoT……）。分兩軌處理：主線只放考試必懂的白話版；補充摺疊放給想多懂一點的學員。只要能在考題情境分辨「該設低溫還是高溫」「這是不是幻覺」「該選哪種模型」就夠了，不必背公式或內部運作。</p><p data-kind="範例">主線（考試必懂）<br/>Temperature 高低 = 「保守 vs 創意」<br/>Prompt 4 元素：角色 + 任務 + 格式 + 範例<br/>Hallucination = 一本正經胡說八道<br/>Diffusion = 從雜訊去噪畫圖<br/>多模態 = 文字 + 圖 + 影一起處理</p><p data-kind="範例">補充（可摺疊 · 想多懂才看）<br/>Top-k / Top-p 採樣演算法數學<br/>Tokenization、向量化、Self-Attention<br/>RLHF 訓練流程、vLLM 加速技術<br/>反向擴散公式、U-Net 架構<br/>CLIP 對比學習原理</p><p data-kind="眉標">(02)</p><h2>生成式 AI 工具 <em>10 大類別</em>總覽</h2><p data-kind="導言">為什麼先看總覽</p><p data-kind="導言">考試不要求你「記名字」，要求你「分得出哪個工具做哪類事」。把這張表想像成「AI 文具店分區」— 想寫文案走第 3 區、想做圖走第 5 區，不用每樣都會用，<strong>會找到對應區就夠了</strong>。</p><figure data-kind="示意"><div class="cat-grid">
+</div></figure><p data-kind="眉標">(01)</p><h2>章首守則：主線 + 補充<em>雙軌分層</em></h2><p data-kind="眉標">為什麼要分層</p><p data-kind="導言">本章名詞密集（Temperature、Top-k、Diffusion、CoT……）。分兩軌處理：主線只放考試必懂的白話版；補充摺疊放給想多懂一點的學員。只要能在考題情境分辨「該設低溫還是高溫」「這是不是幻覺」「該選哪種模型」就夠了，不必背公式或內部運作。</p><p data-kind="範例">主線（考試必懂）<br/>Temperature 高低 = 「保守 vs 創意」<br/>Prompt 4 元素：角色 + 任務 + 格式 + 範例<br/>Hallucination = 一本正經胡說八道<br/>Diffusion = 從雜訊去噪畫圖<br/>多模態 = 文字 + 圖 + 影一起處理</p><p data-kind="範例">補充（可摺疊 · 想多懂才看）<br/>Top-k / Top-p 採樣演算法數學<br/>Tokenization、向量化、Self-Attention<br/>RLHF 訓練流程、vLLM 加速技術<br/>反向擴散公式、U-Net 架構<br/>CLIP 對比學習原理</p><p data-kind="眉標">(02)</p><h2>生成式 AI 工具 <em>10 大類別</em>總覽</h2><p data-kind="眉標">為什麼先看總覽</p><p data-kind="導言">考試不要求你「記名字」，要求你「分得出哪個工具做哪類事」。把這張表想像成「AI 文具店分區」— 想寫文案走第 3 區、想做圖走第 5 區，不用每樣都會用，<strong>會找到對應區就夠了</strong>。</p><figure data-kind="示意"><div class="cat-grid">
 <div class="cat-card">
 <div class="cat-num">1</div>
 <div class="cat-body">
@@ -814,7 +816,7 @@ figure[data-kind="示意"] li::before,figure[data-kind="互動"] li::before{cont
 </div>
 <div class="quiz-ans">UX 永遠是「多開放、少限制」，看到「限制使用者」基本就是錯誤選項。</div>
 </div>
-</div></figure></details><p data-kind="眉標">(07)</p><h2>提示工程（Prompt Engineering）<em>4 元素</em>結構</h2><p data-kind="導言">Prompt Engineering 一句話</p><p data-kind="導言">設計給 AI 的指令，讓它產出你要的結果。含 4 元素的 Prompt，AI 像「拿著清楚 SOP 的店員」— 不會給你「奇怪的奶茶」。</p><figure data-kind="示意"><div class="prompt-grid">
+</div></figure></details><p data-kind="眉標">(07)</p><h2>提示工程（Prompt Engineering）<em>4 元素</em>結構</h2><p data-kind="眉標">Prompt Engineering 一句話</p><p data-kind="導言">設計給 AI 的指令，讓它產出你要的結果。含 4 元素的 Prompt，AI 像「拿著清楚 SOP 的店員」— 不會給你「奇怪的奶茶」。</p><figure data-kind="示意"><div class="prompt-grid">
 <div class="prompt-card">
 <div class="prompt-num">01</div>
 <div class="prompt-title">角色 Role</div>
@@ -865,7 +867,7 @@ figure[data-kind="示意"] li::before,figure[data-kind="互動"] li::before{cont
 <div class="quiz-ans">記法：看到「逐步」「思考步驟」「step by step」→ CoT 答案。</div>
 </div></figure></details><p data-kind="眉標">(09)</p><h2>幻覺現象（<em>Hallucination</em>）</h2><section data-kind="重點"><p>⚠️
 <strong>Hallucination（幻覺現象）</strong>= AI <strong>一本正經地胡說八道</strong> — 文字看起來通順專業，但內容是虛構的（不存在的法規、捏造的人名、編造的數據）。<br/><br/>為什麼會幻覺？AI 是「用機率猜下一個字」的模型，不是「查資料庫」。當訓練資料沒看過的問題，它會「猜一個聽起來合理的答案」。
-</p></section><p data-kind="導言">真實案例</p><p data-kind="導言">美國一名律師 2023 年用 ChatGPT 寫法律訴狀，引用了 6 個「看起來真實」的判例 — 結果全部是 ChatGPT 編的，沒一個真實存在。律師被法院罰款。</p><p>怎麼避免幻覺？</p><table><tbody><tr><th>要求標註來源</th><td>搭配 S2-Q14：適當標註引用來源</td></tr><tr><th>人工查證重要事實</th><td>不要直接 copy 用，尤其法律、數據、人名</td></tr><tr><th>使用搜尋型 AI</th><td>Perplexity 會給連結，幻覺率較低</td></tr><tr><th>Zero-Retention + RAG</th><td>CH7 會詳細講，企業級解法</td></tr></tbody></table><details><summary>▶ 考題詳解 S2-Q30、S2-Q14（點開查看）</summary><figure data-kind="示意"><div class="fold-body">
+</p></section><p data-kind="眉標">真實案例</p><p data-kind="導言">美國一名律師 2023 年用 ChatGPT 寫法律訴狀，引用了 6 個「看起來真實」的判例 — 結果全部是 ChatGPT 編的，沒一個真實存在。律師被法院罰款。</p><p>怎麼避免幻覺？</p><table><tbody><tr><th>要求標註來源</th><td>搭配 S2-Q14：適當標註引用來源</td></tr><tr><th>人工查證重要事實</th><td>不要直接 copy 用，尤其法律、數據、人名</td></tr><tr><th>使用搜尋型 AI</th><td>Perplexity 會給連結，幻覺率較低</td></tr><tr><th>Zero-Retention + RAG</th><td>CH7 會詳細講，企業級解法</td></tr></tbody></table><details><summary>▶ 考題詳解 S2-Q30、S2-Q14（點開查看）</summary><figure data-kind="示意"><div class="fold-body">
 <div class="quiz-item">
 <div class="quiz-q"><span class="exam-badge">S2-Q30</span> 用 AI 寫碳排政策報告，AI 給的「看起來通順、用詞專業」，但法規條文與企業名稱不存在。原因？</div>
 <div class="quiz-opts">

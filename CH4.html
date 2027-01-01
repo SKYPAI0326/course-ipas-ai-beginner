@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -623,7 +625,7 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <div class="outcome-item">認識 GAN、VAE、Diffusion 三大生成式流派的用途與代表模型</div>
 <div class="outcome-item">不會把 SVM、決策樹、VGG 誤判為生成式 AI</div>
 <div class="outcome-item">能正確回答 10 題 iPAS 官方樣題（S1-Q7、Q25、Q26、Q28–Q30、Q32、Q33、S2-Q10、Q13）</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>先把兩個詞<em>翻譯成白話</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">這章學完你能回答的問題：ChatGPT 跟 Google 翻譯差在哪？DALL·E 為什麼叫生成式？公司想做客服自動回覆要用哪種 AI？不必懂數學公式——考試只考「應用判別、模型分類、組成元件」三類，白話版就夠用。</p><p data-kind="範例">鑑別式 AI（Discriminative AI）<br/><strong>在做什麼：</strong>判斷、分類、預測已存在的東西<br/><strong>一句話比喻：</strong>老師批改考卷——這是貓還是狗？這封信是垃圾還是正常？<br/><strong>輸出：</strong>標籤或數字（不生出新東西）</p><p data-kind="範例">生成式 AI（Generative AI）<br/><strong>在做什麼：</strong>創造全新的內容<br/><strong>一句話比喻：</strong>學生寫考卷——畫一張新的貓圖、寫一段廣告文案、合成一段語音<br/><strong>輸出：</strong>新的文字、圖像、音訊（無中生有）</p><section data-kind="重點"><p>🪧
+</div></figure><p data-kind="眉標">(01)</p><h2>先把兩個詞<em>翻譯成白話</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">這章學完你能回答的問題：ChatGPT 跟 Google 翻譯差在哪？DALL·E 為什麼叫生成式？公司想做客服自動回覆要用哪種 AI？不必懂數學公式——考試只考「應用判別、模型分類、組成元件」三類，白話版就夠用。</p><p data-kind="範例">鑑別式 AI（Discriminative AI）<br/><strong>在做什麼：</strong>判斷、分類、預測已存在的東西<br/><strong>一句話比喻：</strong>老師批改考卷——這是貓還是狗？這封信是垃圾還是正常？<br/><strong>輸出：</strong>標籤或數字（不生出新東西）</p><p data-kind="範例">生成式 AI（Generative AI）<br/><strong>在做什麼：</strong>創造全新的內容<br/><strong>一句話比喻：</strong>學生寫考卷——畫一張新的貓圖、寫一段廣告文案、合成一段語音<br/><strong>輸出：</strong>新的文字、圖像、音訊（無中生有）</p><section data-kind="重點"><p>🪧
 <strong>記法：</strong>看到「判斷／辨識／分類／預測」一律是鑑別式；看到「生成／創作／合成／撰寫」一律是生成式。
 </p></section><h3>生活化舉例對比（必背）</h3><table><tbody><tr><th>任務</th><td>鑑別式 / 生成式？（原因）</td></tr><tr><th>Gmail 自動把廣告信丟垃圾匣</th><td><strong>鑑別式</strong>——在「分類」既有的信件</td></tr><tr><th>ChatGPT 幫你寫產品文案</th><td><strong>生成式</strong>——在「創作」新文字</td></tr><tr><th>銀行 AI 判斷刷卡是否盜刷</th><td><strong>鑑別式</strong>——在「判斷」交易屬於哪一類</td></tr><tr><th>Midjourney 生成「太空人騎馬」圖</th><td><strong>生成式</strong>——在「創作」新圖像</td></tr><tr><th>自駕車辨識前方是行人還是路樹</th><td><strong>鑑別式</strong>——在「辨識」物體類別</td></tr><tr><th>Suno 幫你寫一首歌</th><td><strong>生成式</strong>——在「合成」新音樂</td></tr></tbody></table><details><summary>🔬 想多懂一點？——數學符號版（考試不考，點開展開）</summary><p>教科書會講「鑑別式學的是 P(y|x)，生成式學的是 P(x,y)」。白話：</p><ul>
 <li><strong>P(y|x)</strong>：「已知輸入 x，推算標籤 y 的機率」——就是鑑別，從資料推結論。</li>
@@ -869,7 +871,7 @@ figure[data-kind="示意"] .dl-item,figure[data-kind="互動"] .dl-item{backgrou
 <summary>查看解說</summary>
 <div class="quiz-ans-body">VGG（Visual Geometry Group）是 Oxford 2014 年提出的經典 CNN 架構，主要用於影像分類，屬於鑑別式 AI。VAE / GAN / Autoregressive 是生成式三大代表。<br/><strong>陷阱：VGG 名字裡沒有 G（不是 Generative），V-G-G 是「視覺幾何組」團隊名。</strong></div>
 </details>
-</div></figure><p data-kind="眉標">(08)</p><h2>觀念補充（延伸理解）</h2><p data-kind="導言">這一節是什麼</p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><figure data-kind="示意"><div class="transcript-header">
+</div></figure><p data-kind="眉標">(08)</p><h2>觀念補充（延伸理解）</h2><p data-kind="眉標">這一節是什麼</p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><figure data-kind="示意"><div class="transcript-header">
 <span class="transcript-badge">補充</span>
 <span class="transcript-topic">GAN 的「啾啾鞋足球員 vs 守門員」崩潰故事</span>
 </div></figure><figure data-kind="示意"><div class="transcript-body">GAN（對抗式生成網絡）= 生成器（一直畫新圖）+ 判別器（一直批判哪裡不對）。但兩個都是 AI 容易「越走越偏」。啾啾鞋影片可參考：大學做的足球對抗式 GAN——讓 AI 守門員 vs AI 球員，因為兩 AI 抓的細節太細，到後面球員只要做一些沒意義的抽搐，守門員就直接倒在地上，因為它認不出這是什麼動作就 crash 了。這就是訓練不穩定 / 模式崩潰最直觀的例子。<br/><br/><strong>模式崩潰是 GAN 專屬，看到題目寫「生成只剩一種結果」「訓練失敗」綁 GAN，不會出現在判別模型題</strong>。</div></figure><figure data-kind="示意"><div class="transcript-header">

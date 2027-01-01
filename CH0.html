@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -610,9 +612,9 @@ figure[data-kind="示意"] strong,figure[data-kind="互動"] strong{color:var(--
 <div class="outcome-item"><div class="outcome-dot"></div>知道課程地圖 10 章 30 小時的配置，以及哪幾章是重點</div>
 <div class="outcome-item"><div class="outcome-dot"></div>找到適合自己的學習路徑與每週節奏建議</div>
 <div class="outcome-item"><div class="outcome-dot"></div>確認本研習對 0 基礎學員的友善設計承諾</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>你可能是 0 基礎，<em>沒關係</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">很多人看到「AI 認證」就退縮，以為要會程式或統計。本研習的設計對象是非技術背景的職場人員，這裡先把這件事說清楚。</p><p>本研習的設計學員是：行銷、業務、HR、企劃、客服、營運等<strong>非技術背景</strong>的職場人員。我們的核心承諾是：</p><section data-kind="重點"><p>📌
+</div></figure><p data-kind="眉標">(01)</p><h2>你可能是 0 基礎，<em>沒關係</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">很多人看到「AI 認證」就退縮，以為要會程式或統計。本研習的設計對象是非技術背景的職場人員，這裡先把這件事說清楚。</p><p>本研習的設計學員是：行銷、業務、HR、企劃、客服、營運等<strong>非技術背景</strong>的職場人員。我們的核心承諾是：</p><section data-kind="重點"><p>📌
 <strong>設計硬規則</strong>：每個技術名詞首次出現，都會附上中英對照、一句話白話定義、以及生活或商業舉例。不丟英文縮寫不解釋；不列數學公式；不假設你「應該已經知道」什麼是神經網路。
-</p></section><p>如果某個名詞讀完還是看不懂，<strong>那是我們設計得不夠好</strong>，不是你的問題。</p><p><strong>這份研習能保證我考過嗎？</strong>不能直接保證，但設計目標明確——以通過 iPAS AI 應用規劃師初級認證考試為目標。我們做的是：把官方考綱對應到 9 章學習單元、把官方樣題 70 題穿插在各章、章末練習＋CH9 模擬測驗讓你模擬實戰、易混淆名詞與勘誤後正確版本全部做成對比表。</p><p data-kind="眉標">(02)</p><h2>iPAS 認證是什麼？</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">iPAS = 經濟部產業發展署主辦、工業技術研究院執行的「產業人才能力鑑定」（Industry Professional Assessment System）。AI 應用規劃師是其中一項認證類別。</p><p>iPAS 是政府為了推動產業數位轉型，盤點各領域所需專業能力，為從業人員發出的能力證明。AI 應用規劃師認證分<strong>初級 / 中級</strong>兩階段：</p><table>
+</p></section><p>如果某個名詞讀完還是看不懂，<strong>那是我們設計得不夠好</strong>，不是你的問題。</p><p><strong>這份研習能保證我考過嗎？</strong>不能直接保證，但設計目標明確——以通過 iPAS AI 應用規劃師初級認證考試為目標。我們做的是：把官方考綱對應到 9 章學習單元、把官方樣題 70 題穿插在各章、章末練習＋CH9 模擬測驗讓你模擬實戰、易混淆名詞與勘誤後正確版本全部做成對比表。</p><p data-kind="眉標">(02)</p><h2>iPAS 認證是什麼？</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">iPAS = 經濟部產業發展署主辦、工業技術研究院執行的「產業人才能力鑑定」（Industry Professional Assessment System）。AI 應用規劃師是其中一項認證類別。</p><p>iPAS 是政府為了推動產業數位轉型，盤點各領域所需專業能力，為從業人員發出的能力證明。AI 應用規劃師認證分<strong>初級 / 中級</strong>兩階段：</p><table>
 <thead>
 <tr><th>等級</th><th>對應職能</th><th>考試範圍</th></tr>
 </thead>
@@ -634,7 +636,7 @@ figure[data-kind="示意"] strong,figure[data-kind="互動"] strong{color:var(--
       HR 想用 AI 面試初篩——初級規劃師能說明「公平性、可解釋性」風險，提出治理建議。<br/>
       客服部門想導入聊天機器人——初級規劃師能評估平台、規劃 POC（小規模驗證計畫）。
     
-</p></section><p data-kind="眉標">(03)</p><h2>考試格式與評鑑主題</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">兩科、各 35 題、全為單選題、合格門檻為兩科<strong>各別至少 60 分</strong>。</p><table>
+</p></section><p data-kind="眉標">(03)</p><h2>考試格式與評鑑主題</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">兩科、各 35 題、全為單選題、合格門檻為兩科<strong>各別至少 60 分</strong>。</p><table>
 <thead>
 <tr><th>科目</th><th>主題</th><th>題數</th><th>配分</th><th>時間</th></tr>
 </thead>
@@ -656,7 +658,7 @@ figure[data-kind="示意"] strong,figure[data-kind="互動"] strong{color:var(--
 </tbody>
 </table><section data-kind="重點"><p>⚠️
 <strong>易混淆：合格條件</strong>——兩科<strong>各別</strong>達 60 分（不能用一科高分補另一科低分）。每科只考 35 題，題型只有單選（四選一），沒有多選、複選、填空。初級<strong>不考程式碼</strong>，也<strong>不考數學公式計算</strong>。
-</p></section><p><strong>兩科目評鑑主題對應</strong>：</p><h3>科一 人工智慧基礎概論</h3><p>AI 定義與分類（CH1）、資料處理與分析（CH2）、機器學習（CH3）、鑑別式 vs 生成式 AI（CH4）</p><h3>科二 生成式 AI 應用與規劃</h3><p>NC / LC 概念（CH5）、生成式 AI 應用領域與工具（CH6）、生成式 AI 導入評估規劃（CH7）</p><section data-kind="重點"><p><strong>易混淆提示</strong>：GAN（生成對抗網路）屬科一（鑑別 vs 生成的模型面，CH4）；ChatGPT 操作屬科二（生成式 AI 的使用面，CH6）；歐盟 AIA 風險分級屬科一（治理觀念，CH1）；風險管理 6 策略屬科二（導入規劃，CH7）。</p></section><p data-kind="眉標">(04)</p><h2>課程地圖：10 章 30 小時</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">1h 導讀 + 3h AI 基礎（CH1）+ 14h 資料/ML/鑑別生成（CH2-CH4，最重）+ 8h NC-LC/應用/規劃（CH5-CH7）+ 2h 中級延伸（CH8）+ 2h 模擬測驗（CH9）。</p><table>
+</p></section><p><strong>兩科目評鑑主題對應</strong>：</p><h3>科一 人工智慧基礎概論</h3><p>AI 定義與分類（CH1）、資料處理與分析（CH2）、機器學習（CH3）、鑑別式 vs 生成式 AI（CH4）</p><h3>科二 生成式 AI 應用與規劃</h3><p>NC / LC 概念（CH5）、生成式 AI 應用領域與工具（CH6）、生成式 AI 導入評估規劃（CH7）</p><section data-kind="重點"><p><strong>易混淆提示</strong>：GAN（生成對抗網路）屬科一（鑑別 vs 生成的模型面，CH4）；ChatGPT 操作屬科二（生成式 AI 的使用面，CH6）；歐盟 AIA 風險分級屬科一（治理觀念，CH1）；風險管理 6 策略屬科二（導入規劃，CH7）。</p></section><p data-kind="眉標">(04)</p><h2>課程地圖：10 章 30 小時</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">1h 導讀 + 3h AI 基礎（CH1）+ 14h 資料/ML/鑑別生成（CH2-CH4，最重）+ 8h NC-LC/應用/規劃（CH5-CH7）+ 2h 中級延伸（CH8）+ 2h 模擬測驗（CH9）。</p><table>
 <thead>
 <tr>
 <th>章</th>
@@ -734,7 +736,7 @@ figure[data-kind="示意"] strong,figure[data-kind="互動"] strong{color:var(--
 </tbody>
 </table><section data-kind="重點"><p>⭐
 <strong>重點章提示</strong>：CH2 + CH3 合計 10 小時，因為樣題 35 題裡有近半出自這兩章（資料處理約 8 題 + 機器學習約 12 題）。CH4 雖只有 4 小時，但「鑑別 vs 生成」差異是科目一最大的概念分水嶺，必懂。
-</p></section><p>如果你是行銷或客服背景，最關心 ChatGPT 怎麼用，你會想跳到 CH6；但 iPAS 考試會反覆問「為什麼這個 AI 屬於哪一類」「資料品質有什麼問題」，所以<strong>前面 CH1-CH4 不能跳</strong>。先打底再到應用，是經過考綱對齊的順序。</p><p data-kind="眉標">(05)</p><h2>學習路徑建議</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">章序讀 → 每章先讀正文再做章末練習 → 累積到 CH7 後排一次 CH9 模擬考 → 錯題回章複習 → 再考一次。</p><p><strong>單章閱讀 SOP（建議 1-1.5 小時 / 章）</strong>：</p><figure data-kind="示意"><div class="summary-list">
+</p></section><p>如果你是行銷或客服背景，最關心 ChatGPT 怎麼用，你會想跳到 CH6；但 iPAS 考試會反覆問「為什麼這個 AI 屬於哪一類」「資料品質有什麼問題」，所以<strong>前面 CH1-CH4 不能跳</strong>。先打底再到應用，是經過考綱對齊的順序。</p><p data-kind="眉標">(05)</p><h2>學習路徑建議</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">章序讀 → 每章先讀正文再做章末練習 → 累積到 CH7 後排一次 CH9 模擬考 → 錯題回章複習 → 再考一次。</p><p><strong>單章閱讀 SOP（建議 1-1.5 小時 / 章）</strong>：</p><figure data-kind="示意"><div class="summary-list">
 <div class="summary-item"><span class="summary-num">① </span><span>讀「學習目標」+「0 基礎入口」（5 min）——知道這章要解什麼問題</span></div>
 <div class="summary-item"><span class="summary-num">② </span><span>讀正文知識點，遇到不懂的詞先看「白話定義」與「商業/生活例」（30-60 min）</span></div>
 <div class="summary-item"><span class="summary-num">③ </span><span>看「易混淆對比表」——這是考試陷阱題的高發區</span></div>
@@ -752,7 +754,7 @@ figure[data-kind="示意"] strong,figure[data-kind="互動"] strong{color:var(--
 <tr><td>第 5 週</td><td>CH9 模擬測驗 + 錯題複習</td><td>~3h</td></tr>
 <tr><td>第 6 週（選）</td><td>CH8 邁向中級 + 二次模擬</td><td>~2h</td></tr>
 </tbody>
-</table><section data-kind="重點"><p><strong>常見誤區</strong>：「直接做 CH9 模擬考測程度」——沒讀過正文只能拿 30-40%，意義有限，建議讀完 CH1-CH7 再考。「跳過 CH2 因為討厭統計」——CH2 + CH3 占考試近半比重，跳過等於放棄一半分數。「CH8 也要會」——CH8 是中級延伸，不在初級考試範圍，可選讀。</p></section><p data-kind="眉標">(06)</p><h2>0 基礎友善設計：5 種固定元素</h2><p data-kind="導言">一句話精華</p><p data-kind="導言">每個英文縮寫展開、每個技術名詞給生活例、每個易混淆名詞做對比、不要求背公式、不假設會程式——這是本研習的設計硬規則。</p><p>你會在每一章看到這 5 種設計元素：</p><h3>① 一句話精華</h3><p>每個知識點開頭，用最直白的一句話定義。讀完要能說給同事聽。</p><h3>② 簡單來說</h3><p>把技術定義轉成日常語言。沒有英文術語堆疊，沒有公式轟炸。</p><h3>③ 商業/生活例</h3><p>每個概念至少配 1 個職場或生活情境，讓你把名詞掛在具體畫面上。</p><h3>④ 易混淆對比</h3><p>易誤解的兩個名詞放對照表，如「Regularization vs Normalization」「Type I vs Type II Error」。這是考試陷阱題的高發區。</p><h3>⑤ 對應樣題</h3><p>章末或內文連結到官方樣題第幾題，確認你能應試而非只是「讀過」。</p><p><strong>公式類</strong>（如標準差、p 值）只用比喻講概念，公式列在章末速查卡，不要求課堂背誦。<strong>程式碼類</strong>（如 sklearn pipeline）僅在 CH8 中級附錄出現，初級考試不考。</p><p><strong>舉例說明</strong>：CH3 講「監督式學習」時不會丟「給定 (x, y) 對訓練 f: X→Y」這種定義，而是寫：</p><section data-kind="重點"><p><strong>白話範例</strong>：給機器一堆「題目 + 正確答案」（如 1000 封信標好「垃圾」或「正常」），讓它學會看到新信能判斷分類。<br/><strong>商業例</strong>：垃圾郵件過濾、信用卡盜刷偵測、客戶流失預警。</p></section><p data-kind="眉標">(07)</p><h2>講義使用說明與工具準備</h2><p><strong>頁面結構</strong>（每章一致）：頂部進度條（讀到哪、還剩多少）、章節目錄（CH0 → CH9 切換）、正文（知識點 → 章末練習 → 章末小結 → 邁向中級延伸）、底部上一章/下一章導覽。</p><p><strong>互動元素</strong>：章末練習題選答後即時顯示正解 + 詳解；易混淆對比表可展開；中級延伸短註記用淡色框標示、不影響主線學習。</p><p><strong>找不到某名詞？</strong>用 Ctrl/Cmd + F 在當前章內搜尋即可。</p><p><strong>工具準備</strong>：</p><table>
+</table><section data-kind="重點"><p><strong>常見誤區</strong>：「直接做 CH9 模擬考測程度」——沒讀過正文只能拿 30-40%，意義有限，建議讀完 CH1-CH7 再考。「跳過 CH2 因為討厭統計」——CH2 + CH3 占考試近半比重，跳過等於放棄一半分數。「CH8 也要會」——CH8 是中級延伸，不在初級考試範圍，可選讀。</p></section><p data-kind="眉標">(06)</p><h2>0 基礎友善設計：5 種固定元素</h2><p data-kind="眉標">一句話精華</p><p data-kind="導言">每個英文縮寫展開、每個技術名詞給生活例、每個易混淆名詞做對比、不要求背公式、不假設會程式——這是本研習的設計硬規則。</p><p>你會在每一章看到這 5 種設計元素：</p><h3>① 一句話精華</h3><p>每個知識點開頭，用最直白的一句話定義。讀完要能說給同事聽。</p><h3>② 簡單來說</h3><p>把技術定義轉成日常語言。沒有英文術語堆疊，沒有公式轟炸。</p><h3>③ 商業/生活例</h3><p>每個概念至少配 1 個職場或生活情境，讓你把名詞掛在具體畫面上。</p><h3>④ 易混淆對比</h3><p>易誤解的兩個名詞放對照表，如「Regularization vs Normalization」「Type I vs Type II Error」。這是考試陷阱題的高發區。</p><h3>⑤ 對應樣題</h3><p>章末或內文連結到官方樣題第幾題，確認你能應試而非只是「讀過」。</p><p><strong>公式類</strong>（如標準差、p 值）只用比喻講概念，公式列在章末速查卡，不要求課堂背誦。<strong>程式碼類</strong>（如 sklearn pipeline）僅在 CH8 中級附錄出現，初級考試不考。</p><p><strong>舉例說明</strong>：CH3 講「監督式學習」時不會丟「給定 (x, y) 對訓練 f: X→Y」這種定義，而是寫：</p><section data-kind="重點"><p><strong>白話範例</strong>：給機器一堆「題目 + 正確答案」（如 1000 封信標好「垃圾」或「正常」），讓它學會看到新信能判斷分類。<br/><strong>商業例</strong>：垃圾郵件過濾、信用卡盜刷偵測、客戶流失預警。</p></section><p data-kind="眉標">(07)</p><h2>講義使用說明與工具準備</h2><p><strong>頁面結構</strong>（每章一致）：頂部進度條（讀到哪、還剩多少）、章節目錄（CH0 → CH9 切換）、正文（知識點 → 章末練習 → 章末小結 → 邁向中級延伸）、底部上一章/下一章導覽。</p><p><strong>互動元素</strong>：章末練習題選答後即時顯示正解 + 詳解；易混淆對比表可展開；中級延伸短註記用淡色框標示、不影響主線學習。</p><p><strong>找不到某名詞？</strong>用 Ctrl/Cmd + F 在當前章內搜尋即可。</p><p><strong>工具準備</strong>：</p><table>
 <thead>
 <tr><th>項目</th><th>說明</th><th>必要程度</th></tr>
 </thead>

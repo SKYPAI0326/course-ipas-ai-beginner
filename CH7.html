@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -632,7 +634,7 @@ figure[data-kind="示意"] .drift-ex,figure[data-kind="互動"] .drift-ex{font-s
 <div class="outcome-item">說出 AI 專案 6 步驟，且第一步永遠是「明確定義導入目標 + KPI」</div>
 <div class="outcome-item">分辨風險管理四象限（緩解 / 轉移 / 接受 / 規避）+ 倫理風險 vs 營運風險</div>
 <div class="outcome-item">為假想企業撰寫 1 份包含 7 段的生成式 AI 導入評估報告初稿</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>章首守則：整合應用章<em>雙軌分層</em></h2><p data-kind="導言">本章定位</p><p data-kind="導言">本章是整合應用章，名詞濃度高，採「主線白話 + 補充摺疊」雙軌處理。能在考題分辨「該用哪個策略」「這是哪種風險」「順序錯在哪」就夠了。寫導入報告時知道「該問哪些問題」就行。</p><p data-kind="範例">主線（考試必懂）<br/>AI 專案 6 步驟流程<br/>GPU / TPU / NPU 一句話用途<br/>IaaS / PaaS / SaaS 雲端三層<br/>風險管理四象限（緩解/轉移/接受/規避）<br/>Zero-Retention、Zero Trust 一句話</p><p data-kind="範例">補充（可摺疊 · 想多懂才看）<br/>LoRA 低秩微調、知識蒸餾數學<br/>ASIC 客製化深度、邊緣運算架構<br/>Kubernetes、容器化部署細節<br/>NIST AI RMF 完整框架<br/>同態加密、聯邦學習數學</p><p data-kind="眉標">(02)</p><h2>AI 專案規劃 <em>6 步驟</em> ⭐ 章節主軸</h2><section data-kind="重點"><p>⭐
+</div></figure><p data-kind="眉標">(01)</p><h2>章首守則：整合應用章<em>雙軌分層</em></h2><p data-kind="眉標">本章定位</p><p data-kind="導言">本章是整合應用章，名詞濃度高，採「主線白話 + 補充摺疊」雙軌處理。能在考題分辨「該用哪個策略」「這是哪種風險」「順序錯在哪」就夠了。寫導入報告時知道「該問哪些問題」就行。</p><p data-kind="範例">主線（考試必懂）<br/>AI 專案 6 步驟流程<br/>GPU / TPU / NPU 一句話用途<br/>IaaS / PaaS / SaaS 雲端三層<br/>風險管理四象限（緩解/轉移/接受/規避）<br/>Zero-Retention、Zero Trust 一句話</p><p data-kind="範例">補充（可摺疊 · 想多懂才看）<br/>LoRA 低秩微調、知識蒸餾數學<br/>ASIC 客製化深度、邊緣運算架構<br/>Kubernetes、容器化部署細節<br/>NIST AI RMF 完整框架<br/>同態加密、聯邦學習數學</p><p data-kind="眉標">(02)</p><h2>AI 專案規劃 <em>6 步驟</em> ⭐ 章節主軸</h2><section data-kind="重點"><p>⭐
 <strong>第一步永遠是「明確定義導入目標 + KPI」</strong>。這是 iPAS 考試最高頻考點。所有「AI 導入第一步該做什麼」題目，正解都是「明確目標 + KPI」。
 </p></section><section data-kind="步驟" data-label="1"><h3>問題定義（Problem Definition）⭐ 第一步</h3><p>明確要解決什麼商業問題、設定 KPI。比喻：想要什麼風格 + 預算 + 要住幾人（裝潢前的需求確認）</p></section><section data-kind="步驟" data-label="2"><h3>資料蒐集與清理（Data Collection &amp; Cleaning）</h3><p>找資料、ETL、處理隱私。比喻：量空間、選建材</p></section><section data-kind="步驟" data-label="3"><h3>模型設計與訓練（Model Design &amp; Training）</h3><p>選模型、訓練、調參。比喻：真的開始裝潢</p></section><section data-kind="步驟" data-label="4"><h3>模型評估與驗證（Evaluation &amp; Validation）⭐ POC</h3><p>POC、A/B test、偏差檢測。比喻：完工檢查、看樣品屋</p></section><section data-kind="步驟" data-label="5"><h3>部署與監控（Deployment &amp; Monitoring）⭐ Data Drift</h3><p>上線、Data Drift 偵測、自動重訓。比喻：入住、發現問題隨時修</p></section><section data-kind="步驟" data-label="6"><h3>持續優化與回饋（Iteration &amp; Improvement）⭐ 擴散</h3><p>收回饋、迭代、AI 價值擴散。比喻：用幾個月後換家具、優化動線</p></section><p>6 步驟 vs 錯誤起手式（S2-Q35 必懂）</p><table>
 <thead><tr><th>考題選項 / 錯誤起手式</th><th>對應 6 步驟</th><th>為什麼不是第一步</th></tr></thead>
@@ -1022,28 +1024,28 @@ KPI 至少要有<strong>數字、方向、時間或門檻</strong>。「變好�
 </tbody>
 </table><p data-kind="眉標">(12)</p><h2>動手練習：撰寫<em>生成式 AI 導入評估報告</em></h2><section data-kind="重點"><p>⭐
 這是<strong>整章集大成練習，也是整門課最終實務練習</strong>。完成這份報告 = 你已具備初級評估規劃師的核心能力。字數建議：1500–2500 字（A4 1.5–2 頁）。
-</p></section><p>情境設定（任選 1 個）</p><table><tbody><tr><th>情境 A</th><td>中型零售企業（500 人連鎖咖啡品牌，全台 50 家店）痛點：客服信件處理慢、一致性差、24/7 無法值班。目標：3 個月內導入 AI 客服系統</td></tr><tr><th>情境 B</th><td>跨國製造業（電子代工廠，產線在中國 + 台灣）痛點：瑕疵漏檢率高、財務報告準備時間長。目標：6 個月內導入 AI 瑕疵偵測 + AI 財務報告自動化</td></tr><tr><th>情境 C</th><td>教育科技新創（30 人團隊，高中線上學習平台）痛點：個人化學習路徑無法規模化、教材製作慢。目標：4 個月內導入個人化學習推薦系統</td></tr></tbody></table><p>報告必須包含 7 段（請勾選完成項目）</p><figure data-kind="示意"><div class="report-num">第 1 段 · 對應 (02)</div></figure><figure data-kind="示意"><div class="report-title">問題定義 + KPI</div></figure><ul>
+</p></section><p>情境設定（任選 1 個）</p><table><tbody><tr><th>情境 A</th><td>中型零售企業（500 人連鎖咖啡品牌，全台 50 家店）痛點：客服信件處理慢、一致性差、24/7 無法值班。目標：3 個月內導入 AI 客服系統</td></tr><tr><th>情境 B</th><td>跨國製造業（電子代工廠，產線在中國 + 台灣）痛點：瑕疵漏檢率高、財務報告準備時間長。目標：6 個月內導入 AI 瑕疵偵測 + AI 財務報告自動化</td></tr><tr><th>情境 C</th><td>教育科技新創（30 人團隊，高中線上學習平台）痛點：個人化學習路徑無法規模化、教材製作慢。目標：4 個月內導入個人化學習推薦系統</td></tr></tbody></table><p>報告必須包含 7 段（請勾選完成項目）</p><figure data-kind="示意"><div class="report-num">第 1 段 · 對應 (02)</div></figure><figure data-kind="示意"><div class="report-title">問題定義 + KPI</div></figure><ul data-kind="清單">
 <li> 用 SWOT 簡單分析（至少列出優勢、威脅各 1 條）</li>
 <li> 寫出 2–3 個可量化 KPI（含具體數字，如「回應時間 &lt; 30 秒」）</li>
-</ul><figure data-kind="示意"><div class="report-num">第 2 段 · 對應 (04)</div></figure><figure data-kind="示意"><div class="report-title">資料蒐集規劃</div></figure><ul>
+</ul><figure data-kind="示意"><div class="report-num">第 2 段 · 對應 (04)</div></figure><figure data-kind="示意"><div class="report-title">資料蒐集規劃</div></figure><ul data-kind="清單">
 <li> 說明要哪些資料、資料在哪裡</li>
 <li> 是否涉及個資？是否有跨境傳輸風險？</li>
-</ul><figure data-kind="示意"><div class="report-num">第 3 段 · 對應 (03)</div></figure><figure data-kind="示意"><div class="report-title">IT 環境選擇</div></figure><ul>
+</ul><figure data-kind="示意"><div class="report-num">第 3 段 · 對應 (03)</div></figure><figure data-kind="示意"><div class="report-title">IT 環境選擇</div></figure><ul data-kind="清單">
 <li> GPU / TPU / NPU 如何選？</li>
 <li> IaaS / PaaS / SaaS 如何選？自建 vs 租用 vs 外包？</li>
-</ul><figure data-kind="示意"><div class="report-num">第 4 段 · 對應 (05)</div></figure><figure data-kind="示意"><div class="report-title">隱私與資安規劃</div></figure><ul>
+</ul><figure data-kind="示意"><div class="report-num">第 4 段 · 對應 (05)</div></figure><figure data-kind="示意"><div class="report-title">隱私與資安規劃</div></figure><ul data-kind="清單">
 <li> 是否使用 Zero-Retention API？</li>
 <li> 是否導入 Zero Trust Architecture？</li>
 <li> 對應法規（個資法 / GDPR）說明</li>
-</ul><figure data-kind="示意"><div class="report-num">第 5 段 · 對應 (06)</div></figure><figure data-kind="示意"><div class="report-title">風險管理四象限</div></figure><ul>
+</ul><figure data-kind="示意"><div class="report-num">第 5 段 · 對應 (06)</div></figure><figure data-kind="示意"><div class="report-title">風險管理四象限</div></figure><ul data-kind="清單">
 <li> 列出 5 個主要風險</li>
 <li> 每個風險決定用哪個策略（緩解 / 轉移 / 接受 / 規避）</li>
 <li> 至少 1 個倫理風險 + 1 個營運風險</li>
-</ul><figure data-kind="示意"><div class="report-num">第 6 段 · 對應 (07)</div></figure><figure data-kind="示意"><div class="report-title">POC 設計</div></figure><ul>
+</ul><figure data-kind="示意"><div class="report-num">第 6 段 · 對應 (07)</div></figure><figure data-kind="示意"><div class="report-title">POC 設計</div></figure><ul data-kind="清單">
 <li> POC 範圍（小規模試點描述）</li>
 <li> 5 大評估方法選哪些？</li>
 <li> 公平性如何驗證（偏差檢測）？</li>
-</ul><figure data-kind="示意"><div class="report-num">第 7 段 · 對應 (02)+(08)</div></figure><figure data-kind="示意"><div class="report-title">部署與長期維運</div></figure><ul>
+</ul><figure data-kind="示意"><div class="report-num">第 7 段 · 對應 (02)+(08)</div></figure><figure data-kind="示意"><div class="report-title">部署與長期維運</div></figure><ul data-kind="清單">
 <li> 上線 → 監控 → 擴散順序（B → C → A）</li>
 <li> 資料漂移 / 概念漂移如何偵測？</li>
 <li> 多久重新訓練一次？</li>

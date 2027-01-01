@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -640,7 +642,7 @@ figure[data-kind="示意"] .supplement-banner,figure[data-kind="互動"] .supple
 <li><strong>不影響初級通過準備</strong>：即使你完全跳過本章，也不影響你準備初級考試。CH0 ~ CH7 + CH9 模擬測驗已是完整的初級考試準備內容。</li>
 <li><strong>只給已完成 CH9 模擬測驗、且有意進階的學員延伸閱讀</strong>：如果你還在 CH9 模擬測驗沒過 70%，請回頭把 CH0-CH7 再讀一遍，再回來讀本章。</li>
 </ol><p>中級官方學習指引尚未公開，本章為<strong>非官方銜接素材</strong>，僅供進階學習方向參考。實際中級考試範圍以 iPAS 官方未來公布版本為準。
-</p></section><p data-kind="眉標">(01)</p><h2>8.1 中級三科目概覽</h2><p data-kind="導言">為什麼要先認識中級</p><p data-kind="導言">iPAS AI 應用規劃師認證分初級與中級兩階。初級重點在「概念認識與職場應用判斷」；中級則更進一步，重點在「規劃落地、技術細節與工程實務」。</p><section data-kind="重點"><p>💡
+</p></section><p data-kind="眉標">(01)</p><h2>8.1 中級三科目概覽</h2><p data-kind="眉標">為什麼要先認識中級</p><p data-kind="導言">iPAS AI 應用規劃師認證分初級與中級兩階。初級重點在「概念認識與職場應用判斷」；中級則更進一步，重點在「規劃落地、技術細節與工程實務」。</p><section data-kind="重點"><p>💡
 <strong>白話比喻</strong>：初級 = 會點菜（知道菜單上的菜大概是什麼、好不好吃、適合誰）；中級 = 會配菜下單給廚房（知道食材怎麼處理、要先煮什麼後煮什麼、出問題該回頭調整哪個步驟）。兩者用的是同一份菜單，但深度差了一層。
 </p></section><p>中級三科目與初級的對應關係如下：</p><table>
 <thead>
@@ -704,7 +706,7 @@ figure[data-kind="示意"] .supplement-banner,figure[data-kind="互動"] .supple
 </table><section data-kind="重點"><p>再強調一次
 </p><ol>
 <li>上面這些題型<strong>不會出現在初級</strong>。你準備初級時不需要練這些。</li>
-</ol></section><p data-kind="眉標">(03)</p><h2>8.3 中級樣題精選賞析</h2><p data-kind="導言">使用方式</p><p data-kind="導言">以下 4 題從中級樣題（114.09 版）抽出，每題附「為什麼這題已超出初級範圍」說明。讀完當作擴大視野即可，<strong>不必試著答對</strong>。</p><figure data-kind="互動" data-value="CH8.html#1"><div class="question-card">
+</ol></section><p data-kind="眉標">(03)</p><h2>8.3 中級樣題精選賞析</h2><p data-kind="眉標">使用方式</p><p data-kind="導言">以下 4 題從中級樣題（114.09 版）抽出，每題附「為什麼這題已超出初級範圍」說明。讀完當作擴大視野即可，<strong>不必試著答對</strong>。</p><figure data-kind="互動" data-value="CH8.html#1"><div class="question-card">
 <div class="question-card-badge">樣題賞析 1 · 科目一 Q4（Elman 神經網路）</div>
 <div class="question-card-q">下列關於深度學習的敘述，何者錯誤？</div>
 <ul class="question-card-opts">
@@ -787,7 +789,7 @@ print(x_test.shape)</code></div>
 </div>
 </div></figure><section data-kind="重點"><p>✅
 <strong>看完這 4 題的感想對照：</strong><br/>如果你看完覺得「天啊好難」：完全正常。<strong>這就是為什麼這些題目不在初級</strong>。回頭把 CH0-CH7 讀好就夠了。<br/>如果你看完覺得「程式部分還算能讀」：很好，你已經有進階的基礎。可以開始照 8.4 路線圖學習。
-</p></section><p data-kind="眉標">(04)</p><h2>8.4 進階學習路線圖</h2><p data-kind="導言">說明</p><p data-kind="導言">這份路線不是「全部都要會才能考中級」，而是「全部會了之後考起來會比較順」。實際難度視個人背景而定。</p><figure data-kind="示意"><div class="direction-grid">
+</p></section><p data-kind="眉標">(04)</p><h2>8.4 進階學習路線圖</h2><p data-kind="眉標">說明</p><p data-kind="導言">這份路線不是「全部都要會才能考中級」，而是「全部會了之後考起來會比較順」。實際難度視個人背景而定。</p><figure data-kind="示意"><div class="direction-grid">
 <div class="direction-card">
 <div class="direction-num">方向 01</div>
 <div class="direction-name">Python 基礎</div>
@@ -848,7 +850,7 @@ print(x_test.shape)</code></div>
 <strong>實在話</strong>：中級認證價值在於「你能規劃 AI 落地」，不是「你考過一張紙」。如果你只是要在工作上應用 AI，<strong>初級已經足夠</strong>，不必硬考中級。
 </p></section><p data-kind="眉標">(05)</p><h2>觀念補充（延伸理解）</h2><figure data-kind="示意"><div class="supplement-banner">
  ⚠️ <strong>以下內容完全不列入初級認證考試範圍</strong>，全部為中級延伸概念。0 基礎學員可完全跳過本段，直接前往章末常見錯誤觀念釐清。
- </div></figure><details><summary>▶ 展開中級延伸補充（Imagen、CLIP、LoRA、PPO、DPO、Informer、SSM、Prefix Tuning 等共 20+ 段）中級延伸｜初級可跳過</summary><p data-kind="導言">來源說明</p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><p>Imagen 模型 = Google 的 Latent Diffusion 中級延伸｜初級可跳過</p><section data-kind="重點"><p>💡
+ </div></figure><details><summary>▶ 展開中級延伸補充（Imagen、CLIP、LoRA、PPO、DPO、Informer、SSM、Prefix Tuning 等共 20+ 段）中級延伸｜初級可跳過</summary><p data-kind="導言"><strong>來源說明</strong></p><p data-kind="導言">以下為延伸觀念補充，涵蓋考試常見判斷邏輯與延伸概念。非考試必背範圍，但有助於理解選項背後的設計思路。</p><p>Imagen 模型 = Google 的 Latent Diffusion 中級延伸｜初級可跳過</p><section data-kind="重點"><p>💡
 Imagen 是 Google 推出的擴散模型，本質是「降維運算的擴散模型」（Latent Diffusion 變種）。不是直接在像素空間做 diffusion 而是在低維潛在空間，與 Stable Diffusion 同思路。考題中與 ResNet（CNN 分類）、SVM（監督式分類）並排出現時，<strong>只有 Imagen 是生成式</strong>。
 </p></section><p>CLIP 的本質是「對齊」不是「生成」 中級延伸｜初級可跳過</p><section data-kind="重點"><p>💡
 CLIP 把文字和圖像對應到「相同的語義空間」。<strong>功能不是「生成」而是「對齊」</strong>，把多模態的向量拉到同一個比對空間。它是 GPT-4o、Gemini 多模態能力的關鍵基礎，可延伸到音訊。
